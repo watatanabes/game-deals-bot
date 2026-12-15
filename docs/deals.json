@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "epic_641526672f1141f68b0c0d2ae293e523",
+    "store": "Epic Games",
+    "title": "Skull and Bones Deluxe Edition",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/skull-and-bones--deluxe-edition",
+    "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+    "summary": "Epic Gamesにて、海賊の世界を舞台にしたオープンワールドアクション『Skull and Bones Deluxe Edition』が100%OFFの無料（0円）で配信中！プレイヤーは自らの船を率いて大海原で覇権を争います。豪華なDeluxe Editionがタダで手に入る大盤振る舞いです。",
+    "target_player": "海賊の世界観やオープンワールドでの海戦アクションが好きなプレイヤー",
+    "updated_at": "2026-12-15"
+  }
+]
