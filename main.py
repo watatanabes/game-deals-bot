@@ -18,6 +18,8 @@ X_API_SECRET = os.environ.get("X_API_SECRET")
 X_ACCESS_TOKEN = os.environ.get("X_ACCESS_TOKEN")
 X_ACCESS_SECRET = os.environ.get("X_ACCESS_SECRET")
 
+JST = datetime.timezone(datetime.timedelta(hours=9))
+
 
 class GameCopy(BaseModel):
     site_summary: str
@@ -25,19 +27,33 @@ class GameCopy(BaseModel):
     target_player: str
 
 
-def load_deals() -> list[dict]:
-    if not os.path.exists(DEALS_FILE):
+def load_json(path: str) -> list[dict]:
+    if not os.path.exists(path):
         return []
-    with open(DEALS_FILE, "r", encoding="utf-8") as f:
+    with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
-def save_deals(deals: list[dict]) -> None:
-    with open(DEALS_FILE, "w", encoding="utf-8") as f:
-        json.dump(deals[:MAX_DEALS], f, ensure_ascii=False, indent=2)
+def save_json(path: str, data: list[dict]) -> None:
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
 
 
-def update_steam_ranking() -> None:
+def get_x_client() -> tweepy.Client | None:
+    if not all([X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET]):
+        return None
+    return tweepy.Client(
+        consumer_key=X_API_KEY,
+        consumer_secret=X_API_SECRET,
+        access_token=X_ACCESS_TOKEN,
+        access_token_secret=X_ACCESS_SECRET,
+    )
+
+
+def update_steam_ranking(today_str: str) -> tuple[list[dict], bool]:
+    old_ranking = load_json(RANKING_FILE)
+    already_posted_today = bool(old_ranking and old_ranking[0].get("updated_at") == today_str)
+
     url = "https://store.steampowered.com/api/featuredcategories"
     params = {"cc": "jp", "l": "japanese"}
     res = requests.get(url, params=params, timeout=15)
@@ -63,13 +79,36 @@ def update_steam_ranking() -> None:
             "discount_percent": discount,
             "image": item.get("header_image", ""),
             "url": f"https://store.steampowered.com/app/{app_id}/",
+            "updated_at": today_str,
         })
         if len(ranking) >= 10:
             break
 
-    with open(RANKING_FILE, "w", encoding="utf-8") as f:
-        json.dump(ranking, f, ensure_ascii=False, indent=2)
+    save_json(RANKING_FILE, ranking)
     print(f"人気ランキングTOP{len(ranking)}を更新しました。")
+    return ranking, (not already_posted_today)
+
+
+def post_ranking_to_x(ranking: list[dict]) -> None:
+    client = get_x_client()
+    if not client or len(ranking) < 3:
+        return
+
+    lines = ["【今日のSteam人気ランキング TOP3】\n"]
+    medals = ["1位", "2位", "3位"]
+    for i in range(3):
+        r = ranking[i]
+        off = f" (-{r['discount_percent']}%)" if r["discount_percent"] > 0 else ""
+        title = r["title"][:28] + ("…" if len(r["title"]) > 28 else "")
+        lines.append(f"{medals[i]} {title}｜{r['price']}{off}")
+
+    lines.append("\nTOP10と無料配布・激安セールまとめはこちら↓")
+    if SITE_URL:
+        lines.append(SITE_URL)
+    lines.append("#Steam #PCゲーム #ゲームセール")
+
+    client.create_tweet(text="\n".join(lines))
+    print("人気ランキングTOP3をXに投稿しました。")
 
 
 def fetch_epic_free_games(existing_ids: set[str]) -> list[dict]:
@@ -177,8 +216,9 @@ def generate_game_copy(game: dict) -> GameCopy:
     return response.parsed
 
 
-def post_to_x(game: dict, copy: GameCopy) -> None:
-    if not all([X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET]):
+def post_deal_to_x(game: dict, copy: GameCopy) -> None:
+    client = get_x_client()
+    if not client:
         print("X APIキーが未設定のためSNS投稿をスキップします。")
         return
 
@@ -191,21 +231,18 @@ def post_to_x(game: dict, copy: GameCopy) -> None:
         f"#Steam #PCゲーム {tag}\n"
         f"{link}"
     )
-
-    client = tweepy.Client(
-        consumer_key=X_API_KEY,
-        consumer_secret=X_API_SECRET,
-        access_token=X_ACCESS_TOKEN,
-        access_token_secret=X_ACCESS_SECRET,
-    )
     client.create_tweet(text=text)
-    print("Xへの投稿が完了しました。")
+    print("セール情報をXに投稿しました。")
 
 
 def main() -> None:
-    update_steam_ranking()
+    today_str = datetime.datetime.now(JST).date().isoformat()
+    ranking, should_post_ranking = update_steam_ranking(today_str)
 
-    deals = load_deals()
+    if should_post_ranking:
+        post_ranking_to_x(ranking)
+
+    deals = load_json(DEALS_FILE)
     existing_ids = {d["id"] for d in deals}
 
     candidates = fetch_epic_free_games(existing_ids) or fetch_steam_specials(existing_ids)
@@ -227,14 +264,14 @@ def main() -> None:
         "image": target["image"],
         "summary": copy.site_summary,
         "target_player": copy.target_player,
-        "updated_at": datetime.date.today().isoformat(),
+        "updated_at": today_str,
     }
 
     deals.insert(0, new_entry)
-    save_deals(deals)
+    save_json(DEALS_FILE, deals[:MAX_DEALS])
     print(f"サイトデータを更新しました: {target['title']}")
 
-    post_to_x(target, copy)
+    post_deal_to_x(target, copy)
 
 
 if __name__ == "__main__":
