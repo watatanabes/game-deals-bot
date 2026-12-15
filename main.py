@@ -1,4 +1,4 @@
-import datetime
+from datetime import datetime as dt_cls, timedelta, timezone
 import json
 import os
 import requests
@@ -18,7 +18,7 @@ X_API_SECRET = os.environ.get("X_API_SECRET")
 X_ACCESS_TOKEN = os.environ.get("X_ACCESS_TOKEN")
 X_ACCESS_SECRET = os.environ.get("X_ACCESS_SECRET")
 
-JST = datetime.timezone(datetime.timedelta(hours=9))
+JST = timezone(timedelta(hours=9))
 
 
 class GameCopy(BaseModel):
@@ -27,14 +27,14 @@ class GameCopy(BaseModel):
     target_player: str
 
 
-def load_json(path: str) -> list[dict]:
+def load_json(path: str, default):
     if not os.path.exists(path):
-        return []
+        return default
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
-def save_json(path: str, data: list[dict]) -> None:
+def save_json(path: str, data) -> None:
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
@@ -50,68 +50,7 @@ def get_x_client() -> tweepy.Client | None:
     )
 
 
-def update_steam_ranking(today_str: str) -> tuple[list[dict], bool]:
-    old_ranking = load_json(RANKING_FILE)
-    already_posted_today = bool(old_ranking and old_ranking[0].get("updated_at") == today_str)
-
-    url = "https://store.steampowered.com/api/featuredcategories"
-    params = {"cc": "jp", "l": "japanese"}
-    res = requests.get(url, params=params, timeout=15)
-    res.raise_for_status()
-    top_sellers = res.json().get("top_sellers", {}).get("items", [])
-
-    ranking = []
-    seen = set()
-    for item in top_sellers:
-        app_id = item.get("id")
-        if not app_id or app_id in seen:
-            continue
-        seen.add(app_id)
-
-        final_yen = item.get("final_price", 0) // 100
-        discount = item.get("discount_percent", 0)
-        price_text = "無料プレイ" if final_yen == 0 else f"{final_yen:,}円"
-
-        ranking.append({
-            "rank": len(ranking) + 1,
-            "title": item["name"],
-            "price": price_text,
-            "discount_percent": discount,
-            "image": item.get("header_image", ""),
-            "url": f"https://store.steampowered.com/app/{app_id}/",
-            "updated_at": today_str,
-        })
-        if len(ranking) >= 10:
-            break
-
-    save_json(RANKING_FILE, ranking)
-    print(f"人気ランキングTOP{len(ranking)}を更新しました。")
-    return ranking, (not already_posted_today)
-
-
-def post_ranking_to_x(ranking: list[dict]) -> None:
-    client = get_x_client()
-    if not client or len(ranking) < 3:
-        return
-
-    lines = ["【今日のSteam人気ランキング TOP3】\n"]
-    medals = ["1位", "2位", "3位"]
-    for i in range(3):
-        r = ranking[i]
-        off = f" (-{r['discount_percent']}%)" if r["discount_percent"] > 0 else ""
-        title = r["title"][:28] + ("…" if len(r["title"]) > 28 else "")
-        lines.append(f"{medals[i]} {title}｜{r['price']}{off}")
-
-    lines.append("\nTOP10と無料配布・激安セールまとめはこちら↓")
-    if SITE_URL:
-        lines.append(SITE_URL)
-    lines.append("#Steam #PCゲーム #ゲームセール")
-
-    client.create_tweet(text="\n".join(lines))
-    print("人気ランキングTOP3をXに投稿しました。")
-
-
-def fetch_epic_free_games(existing_ids: set[str]) -> list[dict]:
+def fetch_epic_free_games_all() -> list[dict]:
     url = "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions"
     params = {"locale": "ja", "country": "JP", "allowCountries": "JP"}
     res = requests.get(url, params=params, timeout=15)
@@ -131,18 +70,16 @@ def fetch_epic_free_games(existing_ids: set[str]) -> list[dict]:
         if not is_free:
             continue
 
-        game_id = f"epic_{el['id']}"
-        if game_id in existing_ids:
-            continue
-
         slug = el.get("productSlug") or (el.get("catalogNs", {}).get("mappings") or [{}])[0].get("pageSlug", "")
-        store_url = f"https://store.epicgames.com/ja/p/{slug}" if slug else "https://store.epicgames.com/ja/free-games"
+        store_url = ("https://store.epicgames.com/ja/p/" + slug) if slug else "https://store.epicgames.com/ja/free-games"
         img = next((i["url"] for i in el.get("keyImages", []) if i.get("type") in ("OfferImageWide", "Thumbnail")), "")
 
         found.append({
-            "id": game_id,
+            "id": f"epic_{el['id']}",
             "store": "Epic Games",
             "title": el["title"],
+            "original_price_num": 0,
+            "final_price_num": 0,
             "original_price": "有料",
             "final_price": "無料（0円）",
             "discount_percent": 100,
@@ -153,42 +90,103 @@ def fetch_epic_free_games(existing_ids: set[str]) -> list[dict]:
     return found
 
 
-def fetch_steam_specials(existing_ids: set[str]) -> list[dict]:
+def fetch_steam_categories() -> tuple[list[dict], list[dict]]:
     url = "https://store.steampowered.com/api/featuredcategories"
     params = {"cc": "jp", "l": "japanese"}
     res = requests.get(url, params=params, timeout=15)
     res.raise_for_status()
-    items = res.json().get("specials", {}).get("items", [])
+    data = res.json()
 
-    found = []
-    for item in items:
-        discount = item.get("discount_percent", 0)
-        if discount < 50:
-            continue
-        game_id = f"steam_{item['id']}"
-        if game_id in existing_ids:
-            continue
+    def normalize(items: list[dict]) -> list[dict]:
+        result = []
+        seen = set()
+        for item in items:
+            app_id = item.get("id")
+            if not app_id or app_id in seen:
+                continue
+            seen.add(app_id)
+            orig_yen = item.get("original_price", 0) // 100
+            final_yen = item.get("final_price", 0) // 100
+            discount = item.get("discount_percent", 0)
+            result.append({
+                "id": f"steam_{app_id}",
+                "store": "Steam",
+                "title": item["name"],
+                "original_price_num": orig_yen,
+                "final_price_num": final_yen,
+                "original_price": f"¥{orig_yen:,}" if orig_yen > 0 else "",
+                "final_price": "無料" if final_yen == 0 else f"¥{final_yen:,}",
+                "discount_percent": discount,
+                "image": item.get("header_image", ""),
+                "url": "https://store.steampowered.com/app/" + str(app_id) + "/",
+                "description": "",
+            })
+        return result
 
-        orig_yen = item.get("original_price", 0) // 100
-        final_yen = item.get("final_price", 0) // 100
-        if final_yen <= 0:
-            continue
-
-        found.append({
-            "id": game_id,
-            "store": "Steam",
-            "title": item["name"],
-            "original_price": f"{orig_yen:,}円",
-            "final_price": f"{final_yen:,}円",
-            "discount_percent": discount,
-            "url": f"https://store.steampowered.com/app/{item['id']}/",
-            "image": item.get("header_image", ""),
-            "description": "",
-        })
-    return found
+    top_sellers = normalize(data.get("top_sellers", {}).get("items", []))
+    specials = normalize(data.get("specials", {}).get("items", []))
+    return top_sellers, specials
 
 
-def generate_game_copy(game: dict) -> GameCopy:
+def build_all_rankings(today_str: str, top_sellers: list[dict], specials: list[dict], epic_free: list[dict]) -> tuple[dict, bool]:
+    old_data = load_json(RANKING_FILE, {})
+    already_posted = isinstance(old_data, dict) and old_data.get("updated_at") == today_str
+
+    merged_sales = {g["id"]: g for g in (specials + top_sellers) if g["discount_percent"] > 0}
+    sales_list = list(merged_sales.values())
+
+    top_10 = [{**g, "rank": i + 1} for i, g in enumerate(top_sellers[:10])]
+
+    by_discount = sorted(
+        [g for g in sales_list if g["discount_percent"] < 100],
+        key=lambda x: (-x["discount_percent"], x["final_price_num"])
+    )[:10]
+    discount_10 = [{**g, "rank": i + 1} for i, g in enumerate(by_discount)]
+
+    by_price = sorted(
+        [g for g in sales_list if g["final_price_num"] > 0],
+        key=lambda x: (x["final_price_num"], -x["discount_percent"])
+    )[:10]
+    price_10 = [{**g, "rank": i + 1} for i, g in enumerate(by_price)]
+
+    steam_free = [g for g in sales_list if g["discount_percent"] == 100]
+    free_list = [{**g, "rank": i + 1} for i, g in enumerate(epic_free + steam_free)]
+
+    ranking_data = {
+        "updated_at": today_str,
+        "top_sellers": top_10,
+        "discount_ranking": discount_10,
+        "price_ranking": price_10,
+        "free_games": free_list,
+    }
+    save_json(RANKING_FILE, ranking_data)
+    print("各種ランキングデータを更新しました。")
+    return ranking_data, (not already_posted)
+
+
+def post_ranking_to_x(ranking_data: dict) -> None:
+    client = get_x_client()
+    top = ranking_data.get("top_sellers", [])
+    if not client or len(top) < 3:
+        return
+
+    lines = ["【今日のSteam人気ランキング TOP3】\n"]
+    for i in range(3):
+        r = top[i]
+        off = f" (-{r['discount_percent']}%)" if r["discount_percent"] > 0 else ""
+        title = r["title"][:26] + ("…" if len(r["title"]) > 26 else "")
+        lines.append(f"{i+1}位 {title}｜{r['final_price']}{off}")
+
+    lines.append("\n割引率・最安値ランキング＆無料配布まとめ↓")
+    if SITE_URL:
+        lines.append(SITE_URL)
+    lines.append("#Steam #PCゲーム #ゲームセール")
+
+    client.create_tweet(text="\n".join(lines))
+    print("人気ランキングTOP3をXに投稿しました。")
+
+
+def generate_game_copy(game: dict) -> dict:
     client = genai.Client(api_key=GEMINI_API_KEY)
     prompt = f"""
 以下のPCゲームセール情報について、サイト掲載用の解説とX（旧Twitter）の速報投稿文をJSONで生成してください。
@@ -202,7 +200,7 @@ def generate_game_copy(game: dict) -> GameCopy:
 ストア: {game['store']}
 タイトル: {game['title']}
 通常価格: {game['original_price']} → セール価格: {game['final_price']}（{game['discount_percent']}%OFF）
-補足: {game['description'][:200]}
+補足: {game.get('description', '')[:200]}
 """
     response = client.models.generate_content(
         model="gemini-3.8-flash",
@@ -213,10 +211,10 @@ def generate_game_copy(game: dict) -> GameCopy:
             temperature=0.6,
         ),
     )
-    return response.parsed
+    return response.parsed.model_dump()
 
 
-def post_deal_to_x(game: dict, copy: GameCopy) -> None:
+def post_deal_to_x(game: dict, copy_dict: dict) -> None:
     client = get_x_client()
     if not client:
         print("X APIキーが未設定のためSNS投稿をスキップします。")
@@ -227,7 +225,7 @@ def post_deal_to_x(game: dict, copy: GameCopy) -> None:
     text = (
         f"【{game['store']}】{game['title']}\n"
         f"{game['original_price']} → {game['final_price']}\n\n"
-        f"{copy.x_post}\n"
+        f"{copy_dict['x_post']}\n"
         f"#Steam #PCゲーム {tag}\n"
         f"{link}"
     )
@@ -236,22 +234,25 @@ def post_deal_to_x(game: dict, copy: GameCopy) -> None:
 
 
 def main() -> None:
-    today_str = datetime.datetime.now(JST).date().isoformat()
-    ranking, should_post_ranking = update_steam_ranking(today_str)
+    today_str = getattr(dt_cls, "now")(JST).date().isoformat()
+    top_sellers, specials = fetch_steam_categories()
+    epic_free = fetch_epic_free_games_all()
 
+    ranking_data, should_post_ranking = build_all_rankings(today_str, top_sellers, specials, epic_free)
     if should_post_ranking:
-        post_ranking_to_x(ranking)
+        post_ranking_to_x(ranking_data)
 
-    deals = load_json(DEALS_FILE)
+    deals = load_json(DEALS_FILE, [])
     existing_ids = {d["id"] for d in deals}
 
-    candidates = fetch_epic_free_games(existing_ids) or fetch_steam_specials(existing_ids)
+    steam_picks = [g for g in specials if g["discount_percent"] >= 50 and g["final_price_num"] > 0]
+    candidates = [g for g in (epic_free + steam_picks) if g["id"] not in existing_ids]
     if not candidates:
         print("新しく紹介できるセール・無料配布はありませんでした。")
         return
 
     target = candidates[0]
-    copy = generate_game_copy(target)
+    copy_dict = generate_game_copy(target)
 
     new_entry = {
         "id": target["id"],
@@ -262,16 +263,16 @@ def main() -> None:
         "discount_percent": target["discount_percent"],
         "url": target["url"],
         "image": target["image"],
-        "summary": copy.site_summary,
-        "target_player": copy.target_player,
+        "summary": copy_dict["site_summary"],
+        "target_player": copy_dict["target_player"],
         "updated_at": today_str,
     }
 
     deals.insert(0, new_entry)
     save_json(DEALS_FILE, deals[:MAX_DEALS])
-    print(f"サイトデータを更新しました: {target['title']}")
+    print(f"ピックアップを更新しました: {target['title']}")
 
-    post_deal_to_x(target, copy)
+    post_deal_to_x(target, copy_dict)
 
 
 if __name__ == "__main__":
