@@ -5,61 +5,130 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PCゲーム激安セール・無料配布速報</title>
   <style>
-    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px 16px; }
-    .container { max-width: 960px; margin: 0 auto; }
-    header { margin-bottom: 24px; border-bottom: 1px solid #334155; padding-bottom: 16px; }
-    h1 { font-size: 1.5rem; margin: 0 0 8px; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0b1120; color: #f8fafc; margin: 0; padding: 24px 16px 48px; line-height: 1.6; }
+    .container { max-width: 1024px; margin: 0 auto; }
+    header { margin-bottom: 24px; border-bottom: 1px solid #1e293b; padding-bottom: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; }
+    h1 { font-size: 1.6rem; margin: 0 0 6px; background: linear-gradient(90deg, #60a5fa, #34d399); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     .sub { color: #94a3b8; font-size: 0.9rem; margin: 0; }
-    .ad-box { background: #1e293b; border: 1px dashed #475569; border-radius: 10px; padding: 14px; margin-bottom: 24px; font-size: 0.9rem; }
-    .ad-box a { color: #38bdf8; font-weight: bold; }
-    .section-title { font-size: 1.2rem; margin: 28px 0 12px; border-left: 4px solid #3b82f6; padding-left: 10px; }
-    .rank-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; margin-bottom: 24px; }
-    .rank-item { display: flex; align-items: center; gap: 12px; background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 10px; text-decoration: none; color: #f8fafc; transition: border-color 0.2s, transform 0.1s; }
+    .update-badge { font-size: 0.8rem; background: #1e293b; color: #cbd5e1; padding: 4px 12px; border-radius: 999px; border: 1px solid #334155; }
+    .section-title { font-size: 1.2rem; margin: 32px 0 14px; border-left: 4px solid #3b82f6; padding-left: 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+    /* アフィリエイトPRカード（複数ローテーション） */
+    .pr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 28px; }
+    .pr-card { background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid #334155; border-radius: 12px; padding: 14px; text-decoration: none; color: #f8fafc; display: flex; flex-direction: column; gap: 6px; transition: border-color 0.2s, transform 0.15s; }
+    .pr-card:hover { border-color: #38bdf8; transform: translateY(-2px); }
+    .pr-tag { font-size: 0.7rem; font-weight: bold; color: #38bdf8; letter-spacing: 0.05em; }
+    .pr-title { font-size: 0.95rem; font-weight: bold; }
+    .pr-desc { font-size: 0.8rem; color: #94a3b8; }
+    .pr-cta { font-size: 0.8rem; color: #60a5fa; font-weight: bold; margin-top: auto; padding-top: 4px; }
+
+    /* ランキング */
+    .rank-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px; }
+    .rank-item { display: flex; align-items: center; gap: 12px; background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 10px; text-decoration: none; color: #f8fafc; transition: border-color 0.2s, transform 0.15s; }
     .rank-item:hover { border-color: #38bdf8; transform: translateY(-2px); }
-    .rank-num { font-size: 1.2rem; font-weight: bold; color: #facc15; min-width: 28px; text-align: center; }
-    .rank-item img { width: 88px; height: 42px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+    .rank-num { font-size: 1.15rem; font-weight: bold; color: #facc15; min-width: 26px; text-align: center; }
+    .rank-item img { width: 88px; height: 42px; object-fit: cover; border-radius: 6px; flex-shrink: 0; background: #020617; }
     .rank-info { min-width: 0; flex: 1; }
     .rank-title { font-size: 0.9rem; font-weight: bold; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .rank-meta { font-size: 0.8rem; color: #94a3b8; margin-top: 2px; }
     .rank-off { color: #4ade80; font-weight: bold; margin-left: 6px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
-    .card { background: #1e293b; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; border: 1px solid #334155; }
-    .card img { width: 100%; height: 150px; object-fit: cover; background: #020617; }
+
+    /* フィルタボタン */
+    .filters { display: flex; gap: 8px; }
+    .filter-btn { background: #1e293b; color: #cbd5e1; border: 1px solid #334155; border-radius: 999px; padding: 6px 14px; font-size: 0.8rem; cursor: pointer; }
+    .filter-btn.active { background: #2563eb; color: #fff; border-color: #3b82f6; font-weight: bold; }
+
+    /* セールカード */
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+    .card { background: #1e293b; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; border: 1px solid #334155; transition: border-color 0.2s; }
+    .card:hover { border-color: #475569; }
+    .card img { width: 100%; height: 155px; object-fit: cover; background: #020617; }
     .card-body { padding: 14px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
-    .badge { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; background: #2563eb; color: #fff; width: fit-content; }
+    .badge { display: inline-block; font-size: 0.75rem; padding: 2px 10px; border-radius: 999px; background: #2563eb; color: #fff; width: fit-content; font-weight: bold; }
     .badge.free { background: #16a34a; }
     .title { font-size: 1.05rem; font-weight: bold; margin: 0; }
     .price { font-size: 0.95rem; color: #facc15; font-weight: bold; }
-    .summary { font-size: 0.85rem; color: #cbd5e1; line-height: 1.5; margin: 0; }
+    .summary { font-size: 0.85rem; color: #cbd5e1; margin: 0; }
     .target { font-size: 0.8rem; color: #94a3b8; }
     .btn { margin-top: auto; display: block; text-align: center; background: #3b82f6; color: #fff; text-decoration: none; padding: 10px; border-radius: 8px; font-weight: bold; font-size: 0.9rem; }
+    .btn:hover { background: #2563eb; }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>PCゲーム 激安セール・無料配布速報</h1>
-      <p class="sub">Steam（50%OFF以上）とEpic Games（無料配布）の注目タイトルを毎日自動更新</p>
+      <div>
+        <h1>PCゲーム 激安セール・無料配布速報</h1>
+        <p class="sub">Steam（50%OFF以上）とEpic Games（無料配布）の注目タイトルを毎日自動更新</p>
+      </div>
+      <div id="last-update" class="update-badge">毎日 9:00 / 18:00 更新</div>
     </header>
 
-    <div class="ad-box">
-      PR・おすすめ環境：セールで買ったPCゲームを快適に遊ぶなら
-      <a href="ここにAmazonや楽天のアフィリエイトURLを入れる" target="_blank" rel="noopener">高コスパなゲーミングコントローラー・SSD特集</a>
-    </div>
+    <div id="pr-grid" class="pr-grid"></div>
 
     <h2 class="section-title">Steam 今日の人気ランキング TOP10（タップでストアへ）</h2>
     <div id="ranking" class="rank-list">読み込み中...</div>
 
-    <h2 class="section-title">厳選！激安セール・無料配布速報</h2>
+    <div class="section-title">
+      <span>厳選！激安セール・無料配布速報</span>
+      <div class="filters">
+        <button class="filter-btn active" onclick="filterDeals('all', this)">すべて</button>
+        <button class="filter-btn" onclick="filterDeals('free', this)">無料配布</button>
+        <button class="filter-btn" onclick="filterDeals('steam', this)">Steamセール</button>
+      </div>
+    </div>
     <div id="grid" class="grid">読み込み中...</div>
   </div>
 
   <script>
+    // ★ここをご自身の楽天アフィリエイト / AmazonアソシエイトURLに書き換えてください
+    const AFFILIATE_ITEMS = [
+      {
+        tag: "PR｜コントローラー",
+        title: "PCゲームが快適になる高耐久コントローラー",
+        desc: "アクション・RPGを遊ぶなら必須。無線対応で遅延の少ない人気モデルをチェック",
+        url: "ここに楽天またはAmazonのアフィリエイトURLを入れる"
+      },
+      {
+        tag: "PR｜容量不足対策",
+        title: "大容量ゲームもサクサク入る高速M.2 SSD",
+        desc: "セールで買いすぎて容量が足りない人向けの増設用コスパSSD特集",
+        url: "ここに楽天またはAmazonのアフィリエイトURLを入れる"
+      },
+      {
+        tag: "PR｜ゲーミング音響",
+        title: "足音・臨場感が変わる軽量ヘッドセット",
+        desc: "FPSやオープンワールドの没入感を上げる定番モデルをピックアップ",
+        url: "ここに楽天またはAmazonのアフィリエイトURLを入れる"
+      },
+      {
+        tag: "PR｜モニター環境",
+        title: "144Hz以上対応の高コスパゲーミングモニター",
+        desc: "滑らかな映像でPCゲームの楽しさが倍増する売れ筋モデル",
+        url: "ここに楽天またはAmazonのアフィリエイトURLを入れる"
+      }
+    ];
+
+    // アクセスごとに順番をシャッフルして3件表示
+    const shuffledPr = [...AFFILIATE_ITEMS].sort(() => Math.random() - 0.5).slice(0, 3);
+    document.getElementById('pr-grid').innerHTML = shuffledPr.map(item => `
+      <a class="pr-card" href="${item.url}" target="_blank" rel="noopener">
+        <span class="pr-tag">${item.tag}</span>
+        <div class="pr-title">${item.title}</div>
+        <div class="pr-desc">${item.desc}</div>
+        <div class="pr-cta">詳細を見る →</div>
+      </a>
+    `).join('');
+
     fetch('./ranking.json')
       .then(r => r.json())
       .then(list => {
         const el = document.getElementById('ranking');
         if (!list.length) { el.textContent = 'ランキング準備中です。'; return; }
+        if (list[0].updated_at) {
+          document.getElementById('last-update').textContent = `最終更新: ${list[0].updated_at}`;
+        }
         el.innerHTML = list.map(r => `
           <a class="rank-item" href="${r.url}" target="_blank" rel="noopener">
             <div class="rank-num">${r.rank}</div>
@@ -75,26 +144,40 @@
         `).join('');
       });
 
+    let allDeals = [];
+    function renderDeals(items) {
+      const grid = document.getElementById('grid');
+      if (!items.length) { grid.textContent = '該当するセール情報はありません。'; return; }
+      grid.innerHTML = items.map(d => `
+        <article class="card">
+          ${d.image ? `<img src="${d.image}" alt="${d.title}">` : ''}
+          <div class="card-body">
+            <span class="badge ${d.discount_percent === 100 ? 'free' : ''}">
+              ${d.store} / ${d.discount_percent === 100 ? '無料配布' : d.discount_percent + '%OFF'}
+            </span>
+            <h2 class="title">${d.title}</h2>
+            <div class="price">${d.original_price} → ${d.final_price}</div>
+            <p class="summary">${d.summary}</p>
+            <div class="target">おすすめ：${d.target_player}</div>
+            <a class="btn" href="${d.url}" target="_blank" rel="noopener">ストアで確認する</a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterDeals(type, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      if (type === 'free') renderDeals(allDeals.filter(d => d.discount_percent === 100));
+      else if (type === 'steam') renderDeals(allDeals.filter(d => d.store === 'Steam'));
+      else renderDeals(allDeals);
+    }
+
     fetch('./deals.json')
       .then(r => r.json())
       .then(deals => {
-        const grid = document.getElementById('grid');
-        if (!deals.length) { grid.textContent = '現在データ準備中です。'; return; }
-        grid.innerHTML = deals.map(d => `
-          <article class="card">
-            ${d.image ? `<img src="${d.image}" alt="${d.title}">` : ''}
-            <div class="card-body">
-              <span class="badge ${d.discount_percent === 100 ? 'free' : ''}">
-                ${d.store} / ${d.discount_percent === 100 ? '無料配布' : d.discount_percent + '%OFF'}
-              </span>
-              <h2 class="title">${d.title}</h2>
-              <div class="price">${d.original_price} → ${d.final_price}</div>
-              <p class="summary">${d.summary}</p>
-              <div class="target">おすすめ：${d.target_player}</div>
-              <a class="btn" href="${d.url}" target="_blank" rel="noopener">ストアで確認する</a>
-            </div>
-          </article>
-        `).join('');
+        allDeals = deals;
+        renderDeals(allDeals);
       });
   </script>
 </body>
