@@ -14,7 +14,6 @@
     .meta { font-size: 0.8rem; color: #9ca3af; }
     .container { max-width: 1040px; margin: 20px auto; padding: 0 16px 48px; }
 
-    /* ツールバー（タブ + 検索） */
     .toolbar { background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; padding: 10px 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 16px; }
     .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
     .tab-btn { background: #f9fafb; border: 1px solid #d1d5db; color: #374151; padding: 7px 13px; border-radius: 4px; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
@@ -22,7 +21,6 @@
     .tab-btn.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
     .search-box { padding: 7px 12px; border: 1px solid #d1d5db; border-radius: 4px; font-size: 0.85rem; width: 220px; max-width: 100%; }
 
-    /* テーブル風ランキングリスト（SteamDB・価格.comスタイル） */
     .panel { background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; overflow: hidden; }
     .panel-head { background: #f9fafb; border-bottom: 1px solid #e5e7eb; padding: 10px 14px; font-size: 0.9rem; font-weight: 700; color: #374151; display: flex; justify-content: space-between; }
     .row-link { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-bottom: 1px solid #f3f4f6; text-decoration: none; color: inherit; transition: background 0.12s; }
@@ -45,14 +43,12 @@
     .now.free-txt { color: #dc2626; }
     .go-arrow { color: #9ca3af; font-size: 0.9rem; font-weight: 700; }
 
-    /* ピックアップ解説リスト */
     .pick-item { padding: 14px; border-bottom: 1px solid #f3f4f6; display: flex; gap: 14px; align-items: flex-start; text-decoration: none; color: inherit; }
     .pick-item:hover { background: #f9fafb; }
     .pick-thumb { width: 140px; height: 66px; object-fit: cover; border-radius: 4px; flex-shrink: 0; background: #e5e7eb; }
     .pick-summary { font-size: 0.85rem; color: #4b5563; margin: 4px 0; }
     .pick-target { font-size: 0.78rem; color: #6b7280; }
 
-    /* 価格.com風のシンプルな周辺機器PRセクション */
     .pr-section { margin-top: 24px; background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; padding: 14px; }
     .pr-head { font-size: 0.85rem; font-weight: 700; color: #4b5563; margin-bottom: 10px; border-bottom: 1px solid #f3f4f6; padding-bottom: 6px; }
     .pr-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
@@ -103,7 +99,6 @@
   </main>
 
   <script>
-    // ★ご自身の楽天アフィリエイト・AmazonアソシエイトURLに差し替えてください
     const AFFILIATE_ITEMS = [
       { title: "高耐久 PC用ゲームコントローラー", desc: "Steamのアクション・RPGに必須の定番パッド", url: "ここにアフィリエイトURLを入れる" },
       { title: "増設用 高速 M.2 NVMe SSD (1TB/2TB)", desc: "セールで増えたゲームをまとめて保存", url: "ここにアフィリエイトURLを入れる" },
@@ -112,12 +107,11 @@
     ];
 
     const shuffled = [...AFFILIATE_ITEMS].sort(() => Math.random() - 0.5).slice(0, 3);
-    document.getElementById('pr-list').innerHTML = [invalid URL](p => `
-      <a class="pr-link" href="${p.url}" target="_blank" rel="noopener">
-        <strong>${p.title}</strong>
-        <span>${p.desc}</span>
-      </a>
-    `).join('');
+    let prHtml = "";
+    for (const p of shuffled) {
+      prHtml += `<a class="pr-link" href="${p["url"]}" target="_blank" rel="noopener"><strong>${p["title"]}</strong><span>${p["desc"]}</span></a>`;
+    }
+    document.getElementById("pr-list").innerHTML = prHtml;
 
     const TAB_TITLES = {
       top_sellers: "Steam 人気ランキング TOP10",
@@ -129,76 +123,89 @@
 
     let rankingData = {};
     let dealsData = [];
-    let currentTab = 'top_sellers';
+    let currentTab = "top_sellers";
 
     function switchTab(tab, btn) {
       currentTab = tab;
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.getElementById('panel-title').textContent = TAB_TITLES[tab];
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("panel-title").textContent = TAB_TITLES[tab];
       renderCurrent();
     }
 
     function renderCurrent() {
-      const q = document.getElementById('search').value.trim().toLowerCase();
-      const box = document.getElementById('content');
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const box = document.getElementById("content");
 
-      if (currentTab === 'picks') {
-        const list = dealsData.filter(d => d.title.toLowerCase().includes(q));
-        if (!list.length) { box.innerHTML = '<div style="padding:20px;">該当データがありません。</div>'; return; }
-        box.innerHTML = list.map(d => `
-          <a class="pick-item" href="${d.url}" target="_blank" rel="noopener">
-            ${d.image ? `<img class="pick-thumb" src="${d.image}" alt="${d.title}">` : ''}
-            <div class="info">
-              <div class="game-title">${d.title}</div>
-              <span class="store-tag">${[invalid URL]} / ${[invalid URL]_percent === 100 ? '無料配布' : '-' + [invalid URL]_percent + '%'} / ${[invalid URL]_price}</span>
-              <p class="pick-summary">${d.summary}</p>
-              <div class="pick-target">おすすめ：${[invalid URL]_player}</div>
-            </div>
-          </a>
-        `).join('');
+      if (currentTab === "picks") {
+        const list = dealsData.filter(d => d["title"].toLowerCase().includes(q));
+        if (!list.length) {
+          box.innerHTML = '<div style="padding:20px;">該当データがありません。</div>';
+          return;
+        }
+        let html = "";
+        for (const d of list) {
+          const pct = d["discount_percent"];
+          const badgeTxt = pct === 100 ? "無料配布" : ("-" + pct + "%");
+          html += `
+            <a class="pick-item" href="${d["url"]}" target="_blank" rel="noopener">
+              ${d["image"] ? `<img class="pick-thumb" src="${d["image"]}" alt="${d["title"]}">` : ""}
+              <div class="info">
+                <div class="game-title">${d["title"]}</div>
+                <span class="store-tag">${d["store"]} / ${badgeTxt} / ${d["final_price"]}</span>
+                <p class="pick-summary">${d["summary"]}</p>
+                <div class="pick-target">おすすめ：${d["target_player"]}</div>
+              </div>
+            </a>`;
+        }
+        box.innerHTML = html;
         return;
       }
 
       const raw = rankingData[currentTab] || [];
-      const list = raw.filter(g => g.title.toLowerCase().includes(q));
+      const list = raw.filter(g => g["title"].toLowerCase().includes(q));
       if (!list.length) {
         box.innerHTML = '<div style="padding:20px; color:#6b7280;">現在該当するタイトルはありません。</div>';
         return;
       }
 
-      box.innerHTML = [invalid URL](g => {
-        const rankCls = g.rank <= 3 ? `rank-${g.rank}` : '';
-        const isFree = [invalid URL]_percent === 100;
-        return `
-          <a class="row-link" href="${g.url}" target="_blank" rel="noopener">
-            <div class="rank-badge ${rankCls}">${g.rank}</div>
-            ${g.image ? `<img class="thumb" src="${g.image}" alt="${g.title}">` : ''}
+      let html = "";
+      for (const g of list) {
+        const rk = g["rank"];
+        const rankCls = rk <= 3 ? ("rank-" + rk) : "";
+        const pct = g["discount_percent"];
+        const isFree = pct === 100;
+        const orig = g["original_price"];
+        const nowPrice = g["final_price"];
+        html += `
+          <a class="row-link" href="${g["url"]}" target="_blank" rel="noopener">
+            <div class="rank-badge ${rankCls}">${rk}</div>
+            ${g["image"] ? `<img class="thumb" src="${g["image"]}" alt="${g["title"]}">` : ""}
             <div class="info">
-              <div class="game-title">${g.title}</div>
-              <span class="store-tag">${[invalid URL]}</span>
+              <div class="game-title">${g["title"]}</div>
+              <span class="store-tag">${g["store"]}</span>
             </div>
             <div class="price-col">
-              ${[invalid URL]_percent > 0 ? `<span class="off-badge ${isFree ? 'free' : ''}">${isFree ? '無料' : '-' + [invalid URL]_percent + '%'}</span>` : ''}
+              ${pct > 0 ? `<span class="off-badge ${isFree ? "free" : ""}">${isFree ? "無料" : ("-" + pct + "%")}</span>` : ""}
               <div class="prices">
-                ${g.original_price && g.original_price !== [invalid URL]_price ? `<span class="orig">${g.original_price}</span>` : ''}
-                <span class="now ${isFree ? 'free-txt' : ''}">${[invalid URL]_price}</span>
+                ${orig && orig !== nowPrice ? `<span class="orig">${orig}</span>` : ""}
+                <span class="now ${isFree ? "free-txt" : ""}">${nowPrice}</span>
               </div>
               <span class="go-arrow">›</span>
             </div>
-          </a>
-        `;
-      }).join('');
+          </a>`;
+      }
+      box.innerHTML = html;
     }
 
     Promise.all([
-      fetch('./ranking.json').then(r => r.json()).catch(() => ({})),
-      fetch('./deals.json').then(r => r.json()).catch(() => ([]))
+      fetch("./ranking.json").then(r => r.json()).catch(() => ({})),
+      fetch("./deals.json").then(r => r.json()).catch(() => ([]))
     ]).then(([rData, dData]) => {
       rankingData = rData;
       dealsData = dData;
-      if (rData.updated_at) {
-        document.getElementById('last-update').textContent = `最終更新: ${rData.updated_at}`;
+      if (rData["updated_at"]) {
+        document.getElementById("last-update").textContent = "最終更新: " + rData["updated_at"];
       }
       renderCurrent();
     });
