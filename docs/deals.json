@@ -1,5 +1,18 @@
 [
   {
+    "id": "steam_3240220",
+    "store": "Steam",
+    "title": "グランド・セフト・オートV エンハンスト",
+    "original_price": "¥4,380",
+    "final_price": "¥2,190",
+    "discount_percent": 50,
+    "url": "https://store.steampowered.com/app/3240220/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
+    "summary": "オープンワールドアクションの傑作『グランド・セフト・オートV エンハンスト』がSteamにて50%OFFのセール中です。通常価格4,380円のところ、2,190円と半額で購入できます。広大なロスサントスを舞台にした自由度の高いプレイをお得に楽しめる絶好の機会となっています。",
+    "target_player": "オープンワールドや自由度の高いクライムアクションゲームを楽しみたい人",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "steam_361420",
     "store": "Steam",
     "title": "ASTRONEER",
