@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "top_sellers": [
     {
       "id": "steam_4150720",
@@ -30,6 +30,20 @@
       "rank": 2
     },
     {
+      "id": "steam_4327690",
+      "store": "Steam",
+      "title": "～幽霊調教～ ムラムラ巨乳地縛霊を快楽浄化！",
+      "original_price_num": 1900,
+      "final_price_num": 1710,
+      "original_price": "¥1,900",
+      "final_price": "¥1,710",
+      "discount_percent": 10,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4327690/c1890d0a55bcec8d6cc652558e4a850482b34cd4/header_japanese.jpg?t=1797391287",
+      "url": "https://store.steampowered.com/app/4327690/",
+      "description": "",
+      "rank": 3
+    },
+    {
       "id": "steam_361420",
       "store": "Steam",
       "title": "ASTRONEER",
@@ -38,50 +52,36 @@
       "original_price": "¥3,500",
       "final_price": "¥350",
       "discount_percent": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
       "url": "https://store.steampowered.com/app/361420/",
-      "description": "",
-      "rank": 3
-    },
-    {
-      "id": "steam_5124250",
-      "store": "Steam",
-      "title": "メダロット クラシックス プラス　カブトVer.",
-      "original_price_num": 5478,
-      "final_price_num": 3834,
-      "original_price": "¥5,478",
-      "final_price": "¥3,834",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/bc7b4d67dd896ecbdd04fb0d30b593775995e76a/header.jpg?t=1797296185",
-      "url": "https://store.steampowered.com/app/5124250/",
       "description": "",
       "rank": 4
     },
     {
-      "id": "steam_5124290",
+      "id": "steam_2246340",
       "store": "Steam",
-      "title": "メダロット クラシックス プラス　クワガタVer.",
-      "original_price_num": 5478,
-      "final_price_num": 3834,
-      "original_price": "¥5,478",
-      "final_price": "¥3,834",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/36334a2e94ec2f048baaed85f1817357cd148c2c/header.jpg?t=1797296242",
-      "url": "https://store.steampowered.com/app/5124290/",
+      "title": "モンスターハンターワイルズ",
+      "original_price_num": 4990,
+      "final_price_num": 3742,
+      "original_price": "¥4,990",
+      "final_price": "¥3,742",
+      "discount_percent": 25,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
+      "url": "https://store.steampowered.com/app/2246340/",
       "description": "",
       "rank": 5
     },
     {
-      "id": "steam_105995",
+      "id": "steam_78134",
       "store": "Steam",
-      "title": "SPECIAL DARLING EDITION",
-      "original_price_num": 2664,
-      "final_price_num": 2131,
-      "original_price": "¥2,664",
-      "final_price": "¥2,131",
-      "discount_percent": 0,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/105995/qfcbka7ku661pt8u/a0e6847aad6507f2b58fa5489de5e38b945bb662/header_ratio_japanese.jpg?t=1796705881",
-      "url": "https://store.steampowered.com/app/105995/",
+      "title": "MONSTER HUNTER SERIES PACK",
+      "original_price_num": 11970,
+      "final_price_num": 3510,
+      "original_price": "¥11,970",
+      "final_price": "¥3,510",
+      "discount_percent": 56,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
+      "url": "https://store.steampowered.com/app/78134/",
       "description": "",
       "rank": 6
     },
@@ -100,6 +100,20 @@
       "rank": 7
     },
     {
+      "id": "steam_105995",
+      "store": "Steam",
+      "title": "SPECIAL DARLING EDITION",
+      "original_price_num": 2664,
+      "final_price_num": 2131,
+      "original_price": "¥2,664",
+      "final_price": "¥2,131",
+      "discount_percent": 0,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/105995/qfcbka7ku661pt8u/a0e6847aad6507f2b58fa5489de5e38b945bb662/header_ratio_japanese.jpg?t=1796705881",
+      "url": "https://store.steampowered.com/app/105995/",
+      "description": "",
+      "rank": 8
+    },
+    {
       "id": "steam_5207980",
       "store": "Steam",
       "title": "OUTLIER",
@@ -108,36 +122,22 @@
       "original_price": "¥880",
       "final_price": "¥880",
       "discount_percent": 0,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1797032445",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1797428759",
       "url": "https://store.steampowered.com/app/5207980/",
-      "description": "",
-      "rank": 8
-    },
-    {
-      "id": "steam_2246340",
-      "store": "Steam",
-      "title": "モンスターハンターワイルズ",
-      "original_price_num": 4990,
-      "final_price_num": 3742,
-      "original_price": "¥4,990",
-      "final_price": "¥3,742",
-      "discount_percent": 25,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
-      "url": "https://store.steampowered.com/app/2246340/",
       "description": "",
       "rank": 9
     },
     {
-      "id": "steam_78134",
+      "id": "steam_3681610",
       "store": "Steam",
-      "title": "MONSTER HUNTER SERIES PACK",
-      "original_price_num": 11970,
-      "final_price_num": 3510,
-      "original_price": "¥11,970",
-      "final_price": "¥3,510",
-      "discount_percent": 56,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
-      "url": "https://store.steampowered.com/app/78134/",
+      "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+      "original_price_num": 7700,
+      "final_price_num": 7700,
+      "original_price": "¥7,700",
+      "final_price": "¥7,700",
+      "discount_percent": 0,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5992f8dd7390eb6e641437ff0af6f3b32d3ff054/header_japanese.jpg?t=1796736542",
+      "url": "https://store.steampowered.com/app/3681610/",
       "description": "",
       "rank": 10
     }
@@ -152,10 +152,24 @@
       "original_price": "¥3,500",
       "final_price": "¥350",
       "discount_percent": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
       "url": "https://store.steampowered.com/app/361420/",
       "description": "",
       "rank": 1
+    },
+    {
+      "id": "steam_1282100",
+      "store": "Steam",
+      "title": "REMNANT II®",
+      "original_price_num": 5500,
+      "final_price_num": 550,
+      "original_price": "¥5,500",
+      "final_price": "¥550",
+      "discount_percent": 90,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
+      "url": "https://store.steampowered.com/app/1282100/",
+      "description": "",
+      "rank": 2
     },
     {
       "id": "steam_1372280",
@@ -169,7 +183,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/header.jpg?t=1795762576",
       "url": "https://store.steampowered.com/app/1372280/",
       "description": "",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "steam_78134",
@@ -183,7 +197,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
       "url": "https://store.steampowered.com/app/78134/",
       "description": "",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "steam_3240220",
@@ -197,7 +211,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
       "url": "https://store.steampowered.com/app/3240220/",
       "description": "",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "id": "steam_3065800",
+      "store": "Steam",
+      "title": "Marathon",
+      "original_price_num": 4480,
+      "final_price_num": 2240,
+      "original_price": "¥4,480",
+      "final_price": "¥2,240",
+      "discount_percent": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
+      "url": "https://store.steampowered.com/app/3065800/",
+      "description": "",
+      "rank": 6
     },
     {
       "id": "steam_251570",
@@ -211,7 +239,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
       "url": "https://store.steampowered.com/app/251570/",
       "description": "",
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "steam_3357650",
@@ -225,21 +253,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
       "url": "https://store.steampowered.com/app/3357650/",
       "description": "",
-      "rank": 6
-    },
-    {
-      "id": "steam_3216520",
-      "store": "Steam",
-      "title": "Sandcastle  |  サンドキャッスル",
-      "original_price_num": 1400,
-      "final_price_num": 980,
-      "original_price": "¥1,400",
-      "final_price": "¥980",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/5180078bc357fcbc4398e5019c57c8f16a6b242f/header_japanese.jpg?t=1797358769",
-      "url": "https://store.steampowered.com/app/3216520/",
-      "description": "",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "steam_1623730",
@@ -253,33 +267,19 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
       "url": "https://store.steampowered.com/app/1623730/",
       "description": "",
-      "rank": 8
-    },
-    {
-      "id": "steam_5124250",
-      "store": "Steam",
-      "title": "メダロット クラシックス プラス　カブトVer.",
-      "original_price_num": 5478,
-      "final_price_num": 3834,
-      "original_price": "¥5,478",
-      "final_price": "¥3,834",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/bc7b4d67dd896ecbdd04fb0d30b593775995e76a/header.jpg?t=1797296185",
-      "url": "https://store.steampowered.com/app/5124250/",
-      "description": "",
       "rank": 9
     },
     {
-      "id": "steam_5124290",
+      "id": "steam_2288340",
       "store": "Steam",
-      "title": "メダロット クラシックス プラス　クワガタVer.",
-      "original_price_num": 5478,
-      "final_price_num": 3834,
-      "original_price": "¥5,478",
-      "final_price": "¥3,834",
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "original_price_num": 9790,
+      "final_price_num": 6853,
+      "original_price": "¥9,790",
+      "final_price": "¥6,853",
       "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/36334a2e94ec2f048baaed85f1817357cd148c2c/header.jpg?t=1797296242",
-      "url": "https://store.steampowered.com/app/5124290/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
+      "url": "https://store.steampowered.com/app/2288340/",
       "description": "",
       "rank": 10
     }
@@ -294,10 +294,24 @@
       "original_price": "¥3,500",
       "final_price": "¥350",
       "discount_percent": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
       "url": "https://store.steampowered.com/app/361420/",
       "description": "",
       "rank": 1
+    },
+    {
+      "id": "steam_1282100",
+      "store": "Steam",
+      "title": "REMNANT II®",
+      "original_price_num": 5500,
+      "final_price_num": 550,
+      "original_price": "¥5,500",
+      "final_price": "¥550",
+      "discount_percent": 90,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
+      "url": "https://store.steampowered.com/app/1282100/",
+      "description": "",
+      "rank": 2
     },
     {
       "id": "steam_1372280",
@@ -311,33 +325,19 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/header.jpg?t=1795762576",
       "url": "https://store.steampowered.com/app/1372280/",
       "description": "",
-      "rank": 2
-    },
-    {
-      "id": "steam_3216520",
-      "store": "Steam",
-      "title": "Sandcastle  |  サンドキャッスル",
-      "original_price_num": 1400,
-      "final_price_num": 980,
-      "original_price": "¥1,400",
-      "final_price": "¥980",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/5180078bc357fcbc4398e5019c57c8f16a6b242f/header_japanese.jpg?t=1797358769",
-      "url": "https://store.steampowered.com/app/3216520/",
-      "description": "",
       "rank": 3
     },
     {
-      "id": "steam_4348910",
+      "id": "steam_4327690",
       "store": "Steam",
-      "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "original_price_num": 1999,
-      "final_price_num": 1799,
-      "original_price": "¥1,999",
-      "final_price": "¥1,799",
+      "title": "～幽霊調教～ ムラムラ巨乳地縛霊を快楽浄化！",
+      "original_price_num": 1900,
+      "final_price_num": 1710,
+      "original_price": "¥1,900",
+      "final_price": "¥1,710",
       "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/92a876e5bb7cf81738454d30370b7433b162880b/header_alt_assets_3_japanese.jpg?t=1797226482",
-      "url": "https://store.steampowered.com/app/4348910/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4327690/c1890d0a55bcec8d6cc652558e4a850482b34cd4/header_japanese.jpg?t=1797391287",
+      "url": "https://store.steampowered.com/app/4327690/",
       "description": "",
       "rank": 4
     },
@@ -356,6 +356,20 @@
       "rank": 5
     },
     {
+      "id": "steam_3065800",
+      "store": "Steam",
+      "title": "Marathon",
+      "original_price_num": 4480,
+      "final_price_num": 2240,
+      "original_price": "¥4,480",
+      "final_price": "¥2,240",
+      "discount_percent": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
+      "url": "https://store.steampowered.com/app/3065800/",
+      "description": "",
+      "rank": 6
+    },
+    {
       "id": "steam_1623730",
       "store": "Steam",
       "title": "Palworld / パルワールド",
@@ -367,7 +381,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
       "url": "https://store.steampowered.com/app/1623730/",
       "description": "",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "steam_251570",
@@ -381,7 +395,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
       "url": "https://store.steampowered.com/app/251570/",
       "description": "",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "steam_78134",
@@ -395,7 +409,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
       "url": "https://store.steampowered.com/app/78134/",
       "description": "",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "steam_2246340",
@@ -408,20 +422,6 @@
       "discount_percent": 25,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
       "url": "https://store.steampowered.com/app/2246340/",
-      "description": "",
-      "rank": 9
-    },
-    {
-      "id": "steam_5124250",
-      "store": "Steam",
-      "title": "メダロット クラシックス プラス　カブトVer.",
-      "original_price_num": 5478,
-      "final_price_num": 3834,
-      "original_price": "¥5,478",
-      "final_price": "¥3,834",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/bc7b4d67dd896ecbdd04fb0d30b593775995e76a/header.jpg?t=1797296185",
-      "url": "https://store.steampowered.com/app/5124250/",
       "description": "",
       "rank": 10
     }
