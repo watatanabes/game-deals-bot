@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_b5d4165634b946f2a40e5162a7b6288f",
+    "store": "Epic Games",
+    "title": "My Time at Sandrock",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/my-time-at-sandrock",
+    "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+    "summary": "Epic Gamesストアにて『My Time at Sandrock』が100%OFFの無料配布中！荒廃した砂漠の街サンドロックを舞台に、ものづくりや探索、街の復興が楽しめるまちづくりシミュレーションRPGです。気になっていた方は0円で手に入るこのお得な機会をお見逃しなく。",
+    "target_player": "クラフトや街づくりRPGが好きなプレイヤー、探索やサンドボックス系ゲームを楽しみたい方",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "steam_1372280",
     "store": "Steam",
     "title": "MELTY BLOOD: TYPE LUMINA",
