@@ -30,6 +30,20 @@
       "rank": 2
     },
     {
+      "id": "steam_3651540",
+      "store": "Steam",
+      "title": "会社員の覗き見",
+      "original_price_num": 2550,
+      "final_price_num": 2295,
+      "original_price": "¥2,550",
+      "final_price": "¥2,295",
+      "discount_percent": 10,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
+      "url": "https://store.steampowered.com/app/3651540/",
+      "description": "",
+      "rank": 3
+    },
+    {
       "id": "steam_2288340",
       "store": "Steam",
       "title": "ACE COMBAT 8: WINGS OF THEVE",
@@ -41,7 +55,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
       "url": "https://store.steampowered.com/app/2288340/",
       "description": "",
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "id": "steam_3932890",
+      "store": "Steam",
+      "title": "Escape from Tarkov",
+      "original_price_num": 7500,
+      "final_price_num": 5625,
+      "original_price": "¥7,500",
+      "final_price": "¥5,625",
+      "discount_percent": 25,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
+      "url": "https://store.steampowered.com/app/3932890/",
+      "description": "",
+      "rank": 5
     },
     {
       "id": "steam_1010509",
@@ -55,35 +83,35 @@
       "image": "",
       "url": "https://store.steampowered.com/app/1010509/",
       "description": "",
-      "rank": 4
-    },
-    {
-      "id": "steam_4225980",
-      "store": "Steam",
-      "title": "空の軌跡 the 2nd",
-      "original_price_num": 8800,
-      "final_price_num": 7040,
-      "original_price": "¥8,800",
-      "final_price": "¥7,040",
-      "discount_percent": 20,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/24bfb741e98b8ca7e85943a37500b64ee47eca9f/header_japanese.jpg?t=1790979567",
-      "url": "https://store.steampowered.com/app/4225980/",
-      "description": "",
-      "rank": 5
-    },
-    {
-      "id": "steam_5684650",
-      "store": "Steam",
-      "title": "DJMAX RESPECT V - V STAGE PACK",
-      "original_price_num": 2980,
-      "final_price_num": 2682,
-      "original_price": "¥2,980",
-      "final_price": "¥2,682",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684650/c286be49747004cb4f12cc3f6f3befff53bcf945/header.jpg?t=1797476423",
-      "url": "https://store.steampowered.com/app/5684650/",
-      "description": "",
       "rank": 6
+    },
+    {
+      "id": "steam_3718890",
+      "store": "Steam",
+      "title": "Chill with You : Lo-Fi Story - Room & Cozy Activities Expansion",
+      "original_price_num": 900,
+      "final_price_num": 810,
+      "original_price": "¥900",
+      "final_price": "¥810",
+      "discount_percent": 10,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3718890/d6d317ee8a05fec14fe389958914dc00e72b5063/header.jpg?t=1797583710",
+      "url": "https://store.steampowered.com/app/3718890/",
+      "description": "",
+      "rank": 7
+    },
+    {
+      "id": "steam_2868840",
+      "store": "Steam",
+      "title": "Slay the Spire 2",
+      "original_price_num": 2800,
+      "final_price_num": 2240,
+      "original_price": "¥2,800",
+      "final_price": "¥2,240",
+      "discount_percent": 20,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
+      "url": "https://store.steampowered.com/app/2868840/",
+      "description": "",
+      "rank": 8
     },
     {
       "id": "steam_3259780",
@@ -96,34 +124,6 @@
       "discount_percent": 10,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
       "url": "https://store.steampowered.com/app/3259780/",
-      "description": "",
-      "rank": 7
-    },
-    {
-      "id": "steam_78134",
-      "store": "Steam",
-      "title": "MONSTER HUNTER SERIES PACK",
-      "original_price_num": 11970,
-      "final_price_num": 3510,
-      "original_price": "¥11,970",
-      "final_price": "¥3,510",
-      "discount_percent": 56,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
-      "url": "https://store.steampowered.com/app/78134/",
-      "description": "",
-      "rank": 8
-    },
-    {
-      "id": "steam_24542",
-      "store": "Steam",
-      "title": "DELUXE EDITION - DJMAX RESPECT V",
-      "original_price_num": 35260,
-      "final_price_num": 10053,
-      "original_price": "¥35,260",
-      "final_price": "¥10,053",
-      "discount_percent": 68,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/24542/h57y695m28qo5692/header_ratio.jpg?t=1643080138",
-      "url": "https://store.steampowered.com/app/24542/",
       "description": "",
       "rank": 9
     },
@@ -144,20 +144,6 @@
   ],
   "discount_ranking": [
     {
-      "id": "steam_361420",
-      "store": "Steam",
-      "title": "ASTRONEER",
-      "original_price_num": 3500,
-      "final_price_num": 350,
-      "original_price": "¥3,500",
-      "final_price": "¥350",
-      "discount_percent": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-      "url": "https://store.steampowered.com/app/361420/",
-      "description": "",
-      "rank": 1
-    },
-    {
       "id": "steam_3717340",
       "store": "Steam",
       "title": "龍が如く 極２",
@@ -169,35 +155,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717340/efc6402e08611163aeab16ece28143b9abe06073/header_japanese.jpg?t=1797348518",
       "url": "https://store.steampowered.com/app/3717340/",
       "description": "",
+      "rank": 1
+    },
+    {
+      "id": "steam_1091500",
+      "store": "Steam",
+      "title": "サイバーパンク2077",
+      "original_price_num": 8778,
+      "final_price_num": 2633,
+      "original_price": "¥8,778",
+      "final_price": "¥2,633",
+      "discount_percent": 70,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+      "url": "https://store.steampowered.com/app/1091500/",
+      "description": "",
       "rank": 2
-    },
-    {
-      "id": "steam_24542",
-      "store": "Steam",
-      "title": "DELUXE EDITION - DJMAX RESPECT V",
-      "original_price_num": 35260,
-      "final_price_num": 10053,
-      "original_price": "¥35,260",
-      "final_price": "¥10,053",
-      "discount_percent": 68,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/24542/h57y695m28qo5692/header_ratio.jpg?t=1643080138",
-      "url": "https://store.steampowered.com/app/24542/",
-      "description": "",
-      "rank": 3
-    },
-    {
-      "id": "steam_78134",
-      "store": "Steam",
-      "title": "MONSTER HUNTER SERIES PACK",
-      "original_price_num": 11970,
-      "final_price_num": 3510,
-      "original_price": "¥11,970",
-      "final_price": "¥3,510",
-      "discount_percent": 56,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
-      "url": "https://store.steampowered.com/app/78134/",
-      "description": "",
-      "rank": 4
     },
     {
       "id": "steam_814380",
@@ -211,7 +183,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
       "url": "https://store.steampowered.com/app/814380/",
       "description": "",
-      "rank": 5
+      "rank": 3
+    },
+    {
+      "id": "steam_1086940",
+      "store": "Steam",
+      "title": "Baldur's Gate 3",
+      "original_price_num": 8499,
+      "final_price_num": 5524,
+      "original_price": "¥8,499",
+      "final_price": "¥5,524",
+      "discount_percent": 35,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "url": "https://store.steampowered.com/app/1086940/",
+      "description": "",
+      "rank": 4
     },
     {
       "id": "steam_1245620",
@@ -225,7 +211,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "url": "https://store.steampowered.com/app/1245620/",
       "description": "",
-      "rank": 6
+      "rank": 5
     },
     {
       "id": "steam_3357650",
@@ -239,7 +225,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
       "url": "https://store.steampowered.com/app/3357650/",
       "description": "",
-      "rank": 7
+      "rank": 6
     },
     {
       "id": "steam_2288340",
@@ -253,7 +239,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
       "url": "https://store.steampowered.com/app/2288340/",
       "description": "",
-      "rank": 8
+      "rank": 7
     },
     {
       "id": "steam_2246340",
@@ -266,6 +252,20 @@
       "discount_percent": 25,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
       "url": "https://store.steampowered.com/app/2246340/",
+      "description": "",
+      "rank": 8
+    },
+    {
+      "id": "steam_3932890",
+      "store": "Steam",
+      "title": "Escape from Tarkov",
+      "original_price_num": 7500,
+      "final_price_num": 5625,
+      "original_price": "¥7,500",
+      "final_price": "¥5,625",
+      "discount_percent": 25,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
+      "url": "https://store.steampowered.com/app/3932890/",
       "description": "",
       "rank": 9
     },
@@ -286,20 +286,6 @@
   ],
   "price_ranking": [
     {
-      "id": "steam_361420",
-      "store": "Steam",
-      "title": "ASTRONEER",
-      "original_price_num": 3500,
-      "final_price_num": 350,
-      "original_price": "¥3,500",
-      "final_price": "¥350",
-      "discount_percent": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-      "url": "https://store.steampowered.com/app/361420/",
-      "description": "",
-      "rank": 1
-    },
-    {
       "id": "steam_3717340",
       "store": "Steam",
       "title": "龍が如く 極２",
@@ -311,35 +297,63 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717340/efc6402e08611163aeab16ece28143b9abe06073/header_japanese.jpg?t=1797348518",
       "url": "https://store.steampowered.com/app/3717340/",
       "description": "",
+      "rank": 1
+    },
+    {
+      "id": "steam_3718890",
+      "store": "Steam",
+      "title": "Chill with You : Lo-Fi Story - Room & Cozy Activities Expansion",
+      "original_price_num": 900,
+      "final_price_num": 810,
+      "original_price": "¥900",
+      "final_price": "¥810",
+      "discount_percent": 10,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3718890/d6d317ee8a05fec14fe389958914dc00e72b5063/header.jpg?t=1797583710",
+      "url": "https://store.steampowered.com/app/3718890/",
+      "description": "",
       "rank": 2
     },
     {
-      "id": "steam_5684650",
+      "id": "steam_2868840",
       "store": "Steam",
-      "title": "DJMAX RESPECT V - V STAGE PACK",
-      "original_price_num": 2980,
-      "final_price_num": 2682,
-      "original_price": "¥2,980",
-      "final_price": "¥2,682",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684650/c286be49747004cb4f12cc3f6f3befff53bcf945/header.jpg?t=1797476423",
-      "url": "https://store.steampowered.com/app/5684650/",
+      "title": "Slay the Spire 2",
+      "original_price_num": 2800,
+      "final_price_num": 2240,
+      "original_price": "¥2,800",
+      "final_price": "¥2,240",
+      "discount_percent": 20,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
+      "url": "https://store.steampowered.com/app/2868840/",
       "description": "",
       "rank": 3
     },
     {
-      "id": "steam_78134",
+      "id": "steam_3651540",
       "store": "Steam",
-      "title": "MONSTER HUNTER SERIES PACK",
-      "original_price_num": 11970,
-      "final_price_num": 3510,
-      "original_price": "¥11,970",
-      "final_price": "¥3,510",
-      "discount_percent": 56,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
-      "url": "https://store.steampowered.com/app/78134/",
+      "title": "会社員の覗き見",
+      "original_price_num": 2550,
+      "final_price_num": 2295,
+      "original_price": "¥2,550",
+      "final_price": "¥2,295",
+      "discount_percent": 10,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
+      "url": "https://store.steampowered.com/app/3651540/",
       "description": "",
       "rank": 4
+    },
+    {
+      "id": "steam_1091500",
+      "store": "Steam",
+      "title": "サイバーパンク2077",
+      "original_price_num": 8778,
+      "final_price_num": 2633,
+      "original_price": "¥8,778",
+      "final_price": "¥2,633",
+      "discount_percent": 70,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+      "url": "https://store.steampowered.com/app/1091500/",
+      "description": "",
+      "rank": 5
     },
     {
       "id": "steam_2246340",
@@ -353,7 +367,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
       "url": "https://store.steampowered.com/app/2246340/",
       "description": "",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "steam_814380",
@@ -367,7 +381,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
       "url": "https://store.steampowered.com/app/814380/",
       "description": "",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "steam_3357650",
@@ -381,47 +395,33 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
       "url": "https://store.steampowered.com/app/3357650/",
       "description": "",
-      "rank": 7
-    },
-    {
-      "id": "steam_1245620",
-      "store": "Steam",
-      "title": "ELDEN RING",
-      "original_price_num": 9240,
-      "final_price_num": 6006,
-      "original_price": "¥9,240",
-      "final_price": "¥6,006",
-      "discount_percent": 35,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-      "url": "https://store.steampowered.com/app/1245620/",
-      "description": "",
       "rank": 8
     },
     {
-      "id": "steam_2288340",
+      "id": "steam_1086940",
       "store": "Steam",
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
-      "original_price_num": 9790,
-      "final_price_num": 6853,
-      "original_price": "¥9,790",
-      "final_price": "¥6,853",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
-      "url": "https://store.steampowered.com/app/2288340/",
+      "title": "Baldur's Gate 3",
+      "original_price_num": 8499,
+      "final_price_num": 5524,
+      "original_price": "¥8,499",
+      "final_price": "¥5,524",
+      "discount_percent": 35,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "url": "https://store.steampowered.com/app/1086940/",
       "description": "",
       "rank": 9
     },
     {
-      "id": "steam_3259780",
+      "id": "steam_3932890",
       "store": "Steam",
-      "title": "ファイナルファンタジー レゾナンス",
-      "original_price_num": 7678,
-      "final_price_num": 6910,
-      "original_price": "¥7,678",
-      "final_price": "¥6,910",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
-      "url": "https://store.steampowered.com/app/3259780/",
+      "title": "Escape from Tarkov",
+      "original_price_num": 7500,
+      "final_price_num": 5625,
+      "original_price": "¥7,500",
+      "final_price": "¥5,625",
+      "discount_percent": 25,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
+      "url": "https://store.steampowered.com/app/3932890/",
       "description": "",
       "rank": 10
     }
