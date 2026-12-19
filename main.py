@@ -1,8 +1,8 @@
 from datetime import datetime as dt_cls, timedelta, timezone
 import json
 import os
+import re
 import requests
-import tweepy
 from google import genai
 from google.genai import types
 from pydantic import BaseModel
@@ -13,17 +13,16 @@ MAX_DEALS = 60
 SITE_URL = os.environ.get("SITE_URL", "")
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
-X_API_KEY = os.environ.get("X_API_KEY")
-X_API_SECRET = os.environ.get("X_API_SECRET")
-X_ACCESS_TOKEN = os.environ.get("X_ACCESS_TOKEN")
-X_ACCESS_SECRET = os.environ.get("X_ACCESS_SECRET")
+BLUESKY_HANDLE = os.environ.get("BLUESKY_HANDLE", "").strip()
+BLUESKY_APP_PASSWORD = os.environ.get("BLUESKY_APP_PASSWORD", "").strip()
 
 JST = timezone(timedelta(hours=9))
+BSKY_API_BASE = "https://bsky.social/xrpc"
 
 
 class GameCopy(BaseModel):
     site_summary: str
-    x_post: str
+    sns_post: str
     target_player: str
 
 
@@ -39,15 +38,67 @@ def save_json(path: str, data) -> None:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
-def get_x_client() -> tweepy.Client | None:
-    if not all([X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET]):
-        return None
-    return tweepy.Client(
-        consumer_key=X_API_KEY,
-        consumer_secret=X_API_SECRET,
-        access_token=X_ACCESS_TOKEN,
-        access_token_secret=X_ACCESS_SECRET,
+def build_bsky_facets(text: str) -> list[dict]:
+    """URLとハッシュタグをBluesky上でクリック可能にするfacetsをUTF-8バイト位置で生成"""
+    text_bytes = text.encode("utf-8")
+    facets = []
+
+    # URLリンク
+    for m in re.finditer(rb"https?://[^\s]+", text_bytes):
+        url = m.group(0).decode("utf-8")
+        facets.append({
+            "index": {"byteStart": m.start(), "byteEnd": m.end()},
+            "features": [{"$type": "app.bsky.richtext.facet#link", "uri": url}],
+        })
+
+    # ハッシュタグ（日本語対応）
+    for m in re.finditer(r"#([^\s#]+)".encode("utf-8"), text_bytes):
+        tag = m.group(1).decode("utf-8")
+        facets.append({
+            "index": {"byteStart": m.start(), "byteEnd": m.end()},
+            "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": tag}],
+        })
+
+    return facets
+
+
+def post_to_bluesky(text: str) -> None:
+    if not BLUESKY_HANDLE or not BLUESKY_APP_PASSWORD:
+        print("Blueskyの認証情報が未設定のためSNS投稿をスキップします。")
+        return
+
+    # 1. セッション作成
+    auth_res = requests.post(
+        f"{BSKY_API_BASE}/com.atproto.server.createSession",
+        json={"identifier": BLUESKY_HANDLE, "password": BLUESKY_APP_PASSWORD},
+        timeout=15,
     )
+    auth_res.raise_for_status()
+    session = auth_res.json()
+
+    # 2. 投稿レコード作成
+    created_at = getattr(dt_cls, "now")(timezone.utc).isoformat().replace("+00:00", "Z")
+    record = {
+        "$type": "app.bsky.feed.post",
+        "text": text,
+        "createdAt": created_at,
+    }
+    facets = build_bsky_facets(text)
+    if facets:
+        record["facets"] = facets
+
+    post_res = requests.post(
+        f"{BSKY_API_BASE}/com.atproto.repo.createRecord",
+        headers={"Authorization": f"Bearer {session['accessJwt']}"},
+        json={
+            "repo": session["did"],
+            "collection": "app.bsky.feed.post",
+            "record": record,
+        },
+        timeout=15,
+    )
+    post_res.raise_for_status()
+    print("Blueskyへの投稿が完了しました。")
 
 
 def fetch_epic_free_games_all() -> list[dict]:
@@ -71,7 +122,7 @@ def fetch_epic_free_games_all() -> list[dict]:
             continue
 
         slug = el.get("productSlug") or (el.get("catalogNs", {}).get("mappings") or [{}])[0].get("pageSlug", "")
-        store_url = ("https://store.epicgames.com/ja/p/" + slug) if slug else "https://store.epicgames.com/ja/free-games"
+        store_url = f"https://store.epicgames.com/ja/p/{slug}" if slug else "https://store.epicgames.com/ja/free-games"
         img = next((i["url"] for i in el.get("keyImages", []) if i.get("type") in ("OfferImageWide", "Thumbnail")), "")
 
         found.append({
@@ -118,7 +169,7 @@ def fetch_steam_categories() -> tuple[list[dict], list[dict]]:
                 "final_price": "無料" if final_yen == 0 else f"¥{final_yen:,}",
                 "discount_percent": discount,
                 "image": item.get("header_image", ""),
-                "url": "https://store.steampowered.com/app/" + str(app_id) + "/",
+                "url": f"https://store.steampowered.com/app/{app_id}/",
                 "description": "",
             })
         return result
@@ -164,10 +215,9 @@ def build_all_rankings(today_str: str, top_sellers: list[dict], specials: list[d
     return ranking_data, (not already_posted)
 
 
-def post_ranking_to_x(ranking_data: dict) -> None:
-    client = get_x_client()
+def post_ranking_to_bsky(ranking_data: dict) -> None:
     top = ranking_data.get("top_sellers", [])
-    if not client or len(top) < 3:
+    if len(top) < 3:
         return
 
     lines = ["【今日のSteam人気ランキング TOP3】\n"]
@@ -182,18 +232,17 @@ def post_ranking_to_x(ranking_data: dict) -> None:
         lines.append(SITE_URL)
     lines.append("#Steam #PCゲーム #ゲームセール")
 
-    client.create_tweet(text="\n".join(lines))
-    print("人気ランキングTOP3をXに投稿しました。")
+    post_to_bluesky("\n".join(lines))
 
 
 def generate_game_copy(game: dict) -> dict:
     client = genai.Client(api_key=GEMINI_API_KEY)
     prompt = f"""
-以下のPCゲームセール情報について、サイト掲載用の解説とX（旧Twitter）の速報投稿文をJSONで生成してください。
+以下のPCゲームセール情報について、サイト掲載用の解説とSNS（Bluesky）用の速報投稿文をJSONで生成してください。
 
 【ルール】
 - タイトルや割引率など与えられた事実のみを使い、存在しない特典や評価を捏造しない
-- x_postは全角80文字以内で「お得感・ゲームの魅力」が伝わる自然な文にする（URLやハッシュタグは含めない）
+- sns_postは全角100文字以内で「お得感・ゲームの魅力」が伝わる自然な文にする（URLやハッシュタグは含めない）
 - site_summaryは100〜140字で、どんなゲームかと今回のセールのお得度を分かりやすくまとめる
 
 【ゲーム情報】
@@ -214,23 +263,17 @@ def generate_game_copy(game: dict) -> dict:
     return response.parsed.model_dump()
 
 
-def post_deal_to_x(game: dict, copy_dict: dict) -> None:
-    client = get_x_client()
-    if not client:
-        print("X APIキーが未設定のためSNS投稿をスキップします。")
-        return
-
+def post_deal_to_bsky(game: dict, copy_dict: dict) -> None:
     tag = "#無料配布" if game["discount_percent"] == 100 else f"#{game['discount_percent']}パーセントOFF"
     link = SITE_URL if SITE_URL else game["url"]
     text = (
         f"【{game['store']}】{game['title']}\n"
         f"{game['original_price']} → {game['final_price']}\n\n"
-        f"{copy_dict['x_post']}\n"
+        f"{copy_dict['sns_post']}\n"
         f"#Steam #PCゲーム {tag}\n"
         f"{link}"
     )
-    client.create_tweet(text=text)
-    print("セール情報をXに投稿しました。")
+    post_to_bluesky(text)
 
 
 def main() -> None:
@@ -240,7 +283,7 @@ def main() -> None:
 
     ranking_data, should_post_ranking = build_all_rankings(today_str, top_sellers, specials, epic_free)
     if should_post_ranking:
-        post_ranking_to_x(ranking_data)
+        post_ranking_to_bsky(ranking_data)
 
     deals = load_json(DEALS_FILE, [])
     existing_ids = {d["id"] for d in deals}
@@ -272,7 +315,7 @@ def main() -> None:
     save_json(DEALS_FILE, deals[:MAX_DEALS])
     print(f"ピックアップを更新しました: {target['title']}")
 
-    post_deal_to_x(target, copy_dict)
+    post_deal_to_bsky(target, copy_dict)
 
 
 if __name__ == "__main__":
