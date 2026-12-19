@@ -2,20 +2,6 @@
   "updated_at": "2026-12-19",
   "top_sellers": [
     {
-      "id": "steam_1245620",
-      "store": "Steam",
-      "title": "ELDEN RING",
-      "original_price_num": 9240,
-      "final_price_num": 6006,
-      "original_price": "¥9,240",
-      "final_price": "¥6,006",
-      "discount_percent": 35,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-      "url": "https://store.steampowered.com/app/1245620/",
-      "description": "",
-      "rank": 1
-    },
-    {
       "id": "steam_4150720",
       "store": "Steam",
       "title": "PUKEY GODDESS SHOT TRICK",
@@ -27,35 +13,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/fb0f0f178d83fba603c7ace2964ab74f88a41ee2/header_japanese.jpg?t=1797536596",
       "url": "https://store.steampowered.com/app/4150720/",
       "description": "",
+      "rank": 1
+    },
+    {
+      "id": "steam_1245620",
+      "store": "Steam",
+      "title": "ELDEN RING",
+      "original_price_num": 9240,
+      "final_price_num": 6006,
+      "original_price": "¥9,240",
+      "final_price": "¥6,006",
+      "discount_percent": 35,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "url": "https://store.steampowered.com/app/1245620/",
+      "description": "",
       "rank": 2
-    },
-    {
-      "id": "steam_2288340",
-      "store": "Steam",
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
-      "original_price_num": 9790,
-      "final_price_num": 6853,
-      "original_price": "¥9,790",
-      "final_price": "¥6,853",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
-      "url": "https://store.steampowered.com/app/2288340/",
-      "description": "",
-      "rank": 3
-    },
-    {
-      "id": "steam_3651540",
-      "store": "Steam",
-      "title": "会社員の覗き見",
-      "original_price_num": 2550,
-      "final_price_num": 2295,
-      "original_price": "¥2,550",
-      "final_price": "¥2,295",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
-      "url": "https://store.steampowered.com/app/3651540/",
-      "description": "",
-      "rank": 4
     },
     {
       "id": "steam_5207980",
@@ -69,35 +41,35 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1797516790",
       "url": "https://store.steampowered.com/app/5207980/",
       "description": "",
+      "rank": 3
+    },
+    {
+      "id": "steam_2288340",
+      "store": "Steam",
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "original_price_num": 9790,
+      "final_price_num": 6853,
+      "original_price": "¥9,790",
+      "final_price": "¥6,853",
+      "discount_percent": 30,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
+      "url": "https://store.steampowered.com/app/2288340/",
+      "description": "",
+      "rank": 4
+    },
+    {
+      "id": "steam_32830",
+      "store": "Steam",
+      "title": "Banishers: Ghosts of New Eden - Complete Edition",
+      "original_price_num": 8460,
+      "final_price_num": 670,
+      "original_price": "¥8,460",
+      "final_price": "¥670",
+      "discount_percent": 74,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32830/ws7pe10ybkcldyc2/1e2fa941fdafb1df8725c80a0f0d7a99708c3a69/header_ratio.jpg?t=1764606414",
+      "url": "https://store.steampowered.com/app/32830/",
+      "description": "",
       "rank": 5
-    },
-    {
-      "id": "steam_3259780",
-      "store": "Steam",
-      "title": "ファイナルファンタジー レゾナンス",
-      "original_price_num": 7678,
-      "final_price_num": 6910,
-      "original_price": "¥7,678",
-      "final_price": "¥6,910",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
-      "url": "https://store.steampowered.com/app/3259780/",
-      "description": "",
-      "rank": 6
-    },
-    {
-      "id": "steam_3681610",
-      "store": "Steam",
-      "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-      "original_price_num": 7700,
-      "final_price_num": 7700,
-      "original_price": "¥7,700",
-      "final_price": "¥7,700",
-      "discount_percent": 0,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5992f8dd7390eb6e641437ff0af6f3b32d3ff054/header_japanese.jpg?t=1796736542",
-      "url": "https://store.steampowered.com/app/3681610/",
-      "description": "",
-      "rank": 7
     },
     {
       "id": "steam_2868840",
@@ -111,33 +83,61 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
       "url": "https://store.steampowered.com/app/2868840/",
       "description": "",
+      "rank": 6
+    },
+    {
+      "id": "steam_3259780",
+      "store": "Steam",
+      "title": "ファイナルファンタジー レゾナンス",
+      "original_price_num": 7678,
+      "final_price_num": 6910,
+      "original_price": "¥7,678",
+      "final_price": "¥6,910",
+      "discount_percent": 10,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
+      "url": "https://store.steampowered.com/app/3259780/",
+      "description": "",
+      "rank": 7
+    },
+    {
+      "id": "steam_3651540",
+      "store": "Steam",
+      "title": "会社員の覗き見",
+      "original_price_num": 2550,
+      "final_price_num": 2295,
+      "original_price": "¥2,550",
+      "final_price": "¥2,295",
+      "discount_percent": 10,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
+      "url": "https://store.steampowered.com/app/3651540/",
+      "description": "",
       "rank": 8
     },
     {
-      "id": "steam_814380",
+      "id": "steam_3681610",
       "store": "Steam",
-      "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "original_price_num": 8360,
-      "final_price_num": 4180,
-      "original_price": "¥8,360",
-      "final_price": "¥4,180",
-      "discount_percent": 50,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-      "url": "https://store.steampowered.com/app/814380/",
+      "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+      "original_price_num": 7700,
+      "final_price_num": 7700,
+      "original_price": "¥7,700",
+      "final_price": "¥7,700",
+      "discount_percent": 0,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5992f8dd7390eb6e641437ff0af6f3b32d3ff054/header_japanese.jpg?t=1796736542",
+      "url": "https://store.steampowered.com/app/3681610/",
       "description": "",
       "rank": 9
     },
     {
-      "id": "steam_4225980",
+      "id": "steam_1493640",
       "store": "Steam",
-      "title": "空の軌跡 the 2nd",
-      "original_price_num": 8800,
-      "final_price_num": 7040,
-      "original_price": "¥8,800",
-      "final_price": "¥7,040",
-      "discount_percent": 20,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/24bfb741e98b8ca7e85943a37500b64ee47eca9f/header_japanese.jpg?t=1790979567",
-      "url": "https://store.steampowered.com/app/4225980/",
+      "title": "Banishers: Ghosts of New Eden",
+      "original_price_num": 7980,
+      "final_price_num": 1995,
+      "original_price": "¥7,980",
+      "final_price": "¥1,995",
+      "discount_percent": 75,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/header.jpg?t=1763044792",
+      "url": "https://store.steampowered.com/app/1493640/",
       "description": "",
       "rank": 10
     }
@@ -172,6 +172,34 @@
       "rank": 2
     },
     {
+      "id": "steam_1493640",
+      "store": "Steam",
+      "title": "Banishers: Ghosts of New Eden",
+      "original_price_num": 7980,
+      "final_price_num": 1995,
+      "original_price": "¥7,980",
+      "final_price": "¥1,995",
+      "discount_percent": 75,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/header.jpg?t=1763044792",
+      "url": "https://store.steampowered.com/app/1493640/",
+      "description": "",
+      "rank": 3
+    },
+    {
+      "id": "steam_32830",
+      "store": "Steam",
+      "title": "Banishers: Ghosts of New Eden - Complete Edition",
+      "original_price_num": 8460,
+      "final_price_num": 670,
+      "original_price": "¥8,460",
+      "final_price": "¥670",
+      "discount_percent": 74,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32830/ws7pe10ybkcldyc2/1e2fa941fdafb1df8725c80a0f0d7a99708c3a69/header_ratio.jpg?t=1764606414",
+      "url": "https://store.steampowered.com/app/32830/",
+      "description": "",
+      "rank": 4
+    },
+    {
       "id": "steam_1091500",
       "store": "Steam",
       "title": "サイバーパンク2077",
@@ -183,7 +211,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "url": "https://store.steampowered.com/app/1091500/",
       "description": "",
-      "rank": 3
+      "rank": 5
+    },
+    {
+      "id": "steam_2215430",
+      "store": "Steam",
+      "title": "Ghost of Tsushima DIRECTOR'S CUT",
+      "original_price_num": 7590,
+      "final_price_num": 3795,
+      "original_price": "¥7,590",
+      "final_price": "¥3,795",
+      "discount_percent": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "url": "https://store.steampowered.com/app/2215430/",
+      "description": "",
+      "rank": 6
     },
     {
       "id": "steam_814380",
@@ -197,21 +239,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
       "url": "https://store.steampowered.com/app/814380/",
       "description": "",
-      "rank": 4
-    },
-    {
-      "id": "steam_1086940",
-      "store": "Steam",
-      "title": "Baldur's Gate 3",
-      "original_price_num": 8499,
-      "final_price_num": 5524,
-      "original_price": "¥8,499",
-      "final_price": "¥5,524",
-      "discount_percent": 35,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-      "url": "https://store.steampowered.com/app/1086940/",
-      "description": "",
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "steam_1245620",
@@ -225,7 +253,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "url": "https://store.steampowered.com/app/1245620/",
       "description": "",
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "steam_2288340",
@@ -239,7 +267,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
       "url": "https://store.steampowered.com/app/2288340/",
       "description": "",
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "steam_2868840",
@@ -252,34 +280,6 @@
       "discount_percent": 20,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
       "url": "https://store.steampowered.com/app/2868840/",
-      "description": "",
-      "rank": 8
-    },
-    {
-      "id": "steam_4225980",
-      "store": "Steam",
-      "title": "空の軌跡 the 2nd",
-      "original_price_num": 8800,
-      "final_price_num": 7040,
-      "original_price": "¥8,800",
-      "final_price": "¥7,040",
-      "discount_percent": 20,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/24bfb741e98b8ca7e85943a37500b64ee47eca9f/header_japanese.jpg?t=1790979567",
-      "url": "https://store.steampowered.com/app/4225980/",
-      "description": "",
-      "rank": 9
-    },
-    {
-      "id": "steam_3651540",
-      "store": "Steam",
-      "title": "会社員の覗き見",
-      "original_price_num": 2550,
-      "final_price_num": 2295,
-      "original_price": "¥2,550",
-      "final_price": "¥2,295",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
-      "url": "https://store.steampowered.com/app/3651540/",
       "description": "",
       "rank": 10
     }
@@ -300,6 +300,20 @@
       "rank": 1
     },
     {
+      "id": "steam_32830",
+      "store": "Steam",
+      "title": "Banishers: Ghosts of New Eden - Complete Edition",
+      "original_price_num": 8460,
+      "final_price_num": 670,
+      "original_price": "¥8,460",
+      "final_price": "¥670",
+      "discount_percent": 74,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32830/ws7pe10ybkcldyc2/1e2fa941fdafb1df8725c80a0f0d7a99708c3a69/header_ratio.jpg?t=1764606414",
+      "url": "https://store.steampowered.com/app/32830/",
+      "description": "",
+      "rank": 2
+    },
+    {
       "id": "steam_2909400",
       "store": "Steam",
       "title": "FINAL FANTASY VII REBIRTH",
@@ -311,7 +325,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
       "url": "https://store.steampowered.com/app/2909400/",
       "description": "",
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "id": "steam_1493640",
+      "store": "Steam",
+      "title": "Banishers: Ghosts of New Eden",
+      "original_price_num": 7980,
+      "final_price_num": 1995,
+      "original_price": "¥7,980",
+      "final_price": "¥1,995",
+      "discount_percent": 75,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/header.jpg?t=1763044792",
+      "url": "https://store.steampowered.com/app/1493640/",
+      "description": "",
+      "rank": 4
     },
     {
       "id": "steam_2868840",
@@ -325,7 +353,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
       "url": "https://store.steampowered.com/app/2868840/",
       "description": "",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "steam_3651540",
@@ -339,7 +367,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
       "url": "https://store.steampowered.com/app/3651540/",
       "description": "",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "steam_1091500",
@@ -353,7 +381,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "url": "https://store.steampowered.com/app/1091500/",
       "description": "",
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "id": "steam_2215430",
+      "store": "Steam",
+      "title": "Ghost of Tsushima DIRECTOR'S CUT",
+      "original_price_num": 7590,
+      "final_price_num": 3795,
+      "original_price": "¥7,590",
+      "final_price": "¥3,795",
+      "discount_percent": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "url": "https://store.steampowered.com/app/2215430/",
+      "description": "",
+      "rank": 8
     },
     {
       "id": "steam_814380",
@@ -367,21 +409,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
       "url": "https://store.steampowered.com/app/814380/",
       "description": "",
-      "rank": 6
-    },
-    {
-      "id": "steam_1086940",
-      "store": "Steam",
-      "title": "Baldur's Gate 3",
-      "original_price_num": 8499,
-      "final_price_num": 5524,
-      "original_price": "¥8,499",
-      "final_price": "¥5,524",
-      "discount_percent": 35,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-      "url": "https://store.steampowered.com/app/1086940/",
-      "description": "",
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "steam_1245620",
@@ -394,34 +422,6 @@
       "discount_percent": 35,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "url": "https://store.steampowered.com/app/1245620/",
-      "description": "",
-      "rank": 8
-    },
-    {
-      "id": "steam_2288340",
-      "store": "Steam",
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
-      "original_price_num": 9790,
-      "final_price_num": 6853,
-      "original_price": "¥9,790",
-      "final_price": "¥6,853",
-      "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
-      "url": "https://store.steampowered.com/app/2288340/",
-      "description": "",
-      "rank": 9
-    },
-    {
-      "id": "steam_3259780",
-      "store": "Steam",
-      "title": "ファイナルファンタジー レゾナンス",
-      "original_price_num": 7678,
-      "final_price_num": 6910,
-      "original_price": "¥7,678",
-      "final_price": "¥6,910",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
-      "url": "https://store.steampowered.com/app/3259780/",
       "description": "",
       "rank": 10
     }

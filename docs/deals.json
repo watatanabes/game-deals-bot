@@ -1,5 +1,18 @@
 [
   {
+    "id": "steam_3717340",
+    "store": "Steam",
+    "title": "龍が如く 極２",
+    "original_price": "¥3,990",
+    "final_price": "¥399",
+    "discount_percent": 90,
+    "url": "https://store.steampowered.com/app/3717340/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717340/efc6402e08611163aeab16ece28143b9abe06073/header_japanese.jpg?t=1797348518",
+    "summary": "Steamにてアクションアドベンチャー『龍が如く 極２』が90%OFFの399円となる超大型セールを実施中！通常価格3,990円から大幅にプライスダウンしており、桐生一馬の重厚な人間ドラマや爽快なバトルアクションを破格のワンコイン以下でお得に楽しめる絶好の機会です。",
+    "target_player": "龍が如くシリーズのファンや、重厚なストーリーと爽快なアクションを楽しみたいゲーマー",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "steam_1091500",
     "store": "Steam",
     "title": "サイバーパンク2077",
