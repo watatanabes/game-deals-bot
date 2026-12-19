@@ -1,5 +1,18 @@
 [
   {
+    "id": "steam_1091500",
+    "store": "Steam",
+    "title": "サイバーパンク2077",
+    "original_price": "¥8,778",
+    "final_price": "¥2,633",
+    "discount_percent": 70,
+    "url": "https://store.steampowered.com/app/1091500/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+    "summary": "巨大都市ナイトシティを舞台にしたオープンワールドRPG『サイバーパンク2077』がSteamでセール中！通常価格8,778円のところ、70%OFFの2,633円で購入可能です。サイバーパンクの世界観を本格的に体験できる話題作を大幅な割引価格で手に入れるチャンスです。",
+    "target_player": "オープンワールドRPGやサイバーパンクの世界観が好きなPCゲーマー",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "epic_7b086ec5e2da42aa95a0197c4bea79e2",
     "store": "Epic Games",
     "title": "PlateUp!",
