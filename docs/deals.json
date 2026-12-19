@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_7b086ec5e2da42aa95a0197c4bea79e2",
+    "store": "Epic Games",
+    "title": "PlateUp!",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/plateup-a99631",
+    "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+    "summary": "Epic Gamesにて、レストラン経営と料理アクションが融合した『PlateUp!』が100%OFFの無料配布を実施中！通常は有料の本作が今なら0円で手に入る絶好のチャンスです。仲間と一緒に遊べるゲームを探している方は、この非常にお得な機会にぜひ手に入れておきましょう。",
+    "target_player": "協力プレイができる料理・経営アクションゲームをお得に手に入れたい人",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "steam_814380",
     "store": "Steam",
     "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
