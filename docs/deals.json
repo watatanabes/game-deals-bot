@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_72467132b3e742c79481a79eaf6c9acc",
+    "store": "Epic Games",
+    "title": "1000xRESIST",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/1000xresist-fd0537",
+    "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+    "summary": "Epic Gamesストアにて『1000xRESIST』が無料（100%OFF）で配信中です。通常有料のタイトルが0円で手に入る非常にお得な機会となっています。本作をまだ遊んだことがない方や気になっていた方は、ぜひこのチャンスをお見逃しなくチェックしてライブラリに追加しましょう。",
+    "target_player": "Epic Gamesのセールや無料配布をチェックしている方や『1000xRESIST』をお得にプレイしたい方",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "steam_3717340",
     "store": "Steam",
     "title": "龍が如く 極２",
