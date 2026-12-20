@@ -1,5 +1,18 @@
 [
   {
+    "id": "steam_2909400",
+    "store": "Steam",
+    "title": "FINAL FANTASY VII REBIRTH",
+    "original_price": "¥6,578",
+    "final_price": "¥986",
+    "discount_percent": 85,
+    "url": "https://store.steampowered.com/app/2909400/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+    "summary": "Steamにて『FINAL FANTASY VII REBIRTH』が85%OFFセール中！通常価格6,578円が986円と、1,000円を切る破格の値段で購入可能です。壮大な冒険とバトルを楽しめる名作RPGをお得に手に入れる絶好のチャンスとなっています。",
+    "target_player": "FFシリーズが好きな方や、大作RPGを圧倒的な低価格で遊びたいゲーマー",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "epic_72467132b3e742c79481a79eaf6c9acc",
     "store": "Epic Games",
     "title": "1000xRESIST",
