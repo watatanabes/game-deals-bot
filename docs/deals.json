@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_81a75596086e4f83892d91474be74590",
+    "store": "Epic Games",
+    "title": "Graveyard Keeper",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/graveyard-keeper-fa5116",
+    "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+    "summary": "Epic Gamesストアにて、中世墓地管理シミュレーション『Graveyard Keeper』が100%OFFの無料（0円）で配布中です。プレイヤーは墓守となり、遺体の埋葬や資源管理、クラフトを行いながら墓地を運営します。通常有料の作品を0円で手に入れられるお得な機会です。",
+    "target_player": "墓地管理やクラフト要素のあるシミュレーションゲームが好きな人",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "steam_2909400",
     "store": "Steam",
     "title": "FINAL FANTASY VII REBIRTH",
