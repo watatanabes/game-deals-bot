@@ -2,20 +2,6 @@
   "updated_at": "2026-12-21",
   "top_sellers": [
     {
-      "id": "steam_4150720",
-      "store": "Steam",
-      "title": "PUKEY GODDESS SHOT TRICK",
-      "original_price_num": 666,
-      "final_price_num": 666,
-      "original_price": "¥666",
-      "final_price": "¥666",
-      "discount_percent": 0,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/fb0f0f178d83fba603c7ace2964ab74f88a41ee2/header_japanese.jpg?t=1797536596",
-      "url": "https://store.steampowered.com/app/4150720/",
-      "description": "",
-      "rank": 1
-    },
-    {
       "id": "steam_1245620",
       "store": "Steam",
       "title": "ELDEN RING",
@@ -26,6 +12,20 @@
       "discount_percent": 35,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "url": "https://store.steampowered.com/app/1245620/",
+      "description": "",
+      "rank": 1
+    },
+    {
+      "id": "steam_4150720",
+      "store": "Steam",
+      "title": "PUKEY GODDESS SHOT TRICK",
+      "original_price_num": 666,
+      "final_price_num": 666,
+      "original_price": "¥666",
+      "final_price": "¥666",
+      "discount_percent": 0,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/fb0f0f178d83fba603c7ace2964ab74f88a41ee2/header_japanese.jpg?t=1797536596",
+      "url": "https://store.steampowered.com/app/4150720/",
       "description": "",
       "rank": 2
     },
@@ -44,20 +44,6 @@
       "rank": 3
     },
     {
-      "id": "steam_3681610",
-      "store": "Steam",
-      "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-      "original_price_num": 7700,
-      "final_price_num": 7700,
-      "original_price": "¥7,700",
-      "final_price": "¥7,700",
-      "discount_percent": 0,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5992f8dd7390eb6e641437ff0af6f3b32d3ff054/header_japanese.jpg?t=1796736542",
-      "url": "https://store.steampowered.com/app/3681610/",
-      "description": "",
-      "rank": 4
-    },
-    {
       "id": "steam_5207980",
       "store": "Steam",
       "title": "OUTLIER",
@@ -66,10 +52,52 @@
       "original_price": "¥880",
       "final_price": "¥880",
       "discount_percent": 0,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1797516790",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1797846608",
       "url": "https://store.steampowered.com/app/5207980/",
       "description": "",
+      "rank": 4
+    },
+    {
+      "id": "steam_1202520",
+      "store": "Steam",
+      "title": "Fallout 1st",
+      "original_price_num": 1430,
+      "final_price_num": 1430,
+      "original_price": "¥1,430",
+      "final_price": "¥1,430",
+      "discount_percent": 0,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202520/header.jpg?t=1718719668",
+      "url": "https://store.steampowered.com/app/1202520/",
+      "description": "",
       "rank": 5
+    },
+    {
+      "id": "steam_2246340",
+      "store": "Steam",
+      "title": "モンスターハンターワイルズ",
+      "original_price_num": 4990,
+      "final_price_num": 3742,
+      "original_price": "¥4,990",
+      "final_price": "¥3,742",
+      "discount_percent": 25,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
+      "url": "https://store.steampowered.com/app/2246340/",
+      "description": "",
+      "rank": 6
+    },
+    {
+      "id": "steam_814380",
+      "store": "Steam",
+      "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "original_price_num": 8360,
+      "final_price_num": 4180,
+      "original_price": "¥8,360",
+      "final_price": "¥4,180",
+      "discount_percent": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "url": "https://store.steampowered.com/app/814380/",
+      "description": "",
+      "rank": 7
     },
     {
       "id": "steam_2868840",
@@ -82,34 +110,6 @@
       "discount_percent": 20,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
       "url": "https://store.steampowered.com/app/2868840/",
-      "description": "",
-      "rank": 6
-    },
-    {
-      "id": "steam_9121",
-      "store": "Steam",
-      "title": "アトリエ ～アーランドの錬金術士１・２・３～ DX",
-      "original_price_num": 15840,
-      "final_price_num": 2706,
-      "original_price": "¥15,840",
-      "final_price": "¥2,706",
-      "discount_percent": 82,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/9121/vbbcpcffnlu81r3q/header_ratio_japanese.jpg?t=1648443742",
-      "url": "https://store.steampowered.com/app/9121/",
-      "description": "",
-      "rank": 7
-    },
-    {
-      "id": "steam_3259780",
-      "store": "Steam",
-      "title": "ファイナルファンタジー レゾナンス",
-      "original_price_num": 7678,
-      "final_price_num": 6910,
-      "original_price": "¥7,678",
-      "final_price": "¥6,910",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
-      "url": "https://store.steampowered.com/app/3259780/",
       "description": "",
       "rank": 8
     },
@@ -126,23 +126,23 @@
       "url": "https://store.steampowered.com/app/3651540/",
       "description": "",
       "rank": 9
-    },
-    {
-      "id": "steam_4570720",
-      "store": "Steam",
-      "title": "ドラゴンソード:アウェイクニング",
-      "original_price_num": 3480,
-      "final_price_num": 2610,
-      "original_price": "¥3,480",
-      "final_price": "¥2,610",
-      "discount_percent": 25,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
-      "url": "https://store.steampowered.com/app/4570720/",
-      "description": "",
-      "rank": 10
     }
   ],
   "discount_ranking": [
+    {
+      "id": "steam_361420",
+      "store": "Steam",
+      "title": "ASTRONEER",
+      "original_price_num": 3500,
+      "final_price_num": 350,
+      "original_price": "¥3,500",
+      "final_price": "¥350",
+      "discount_percent": 90,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
+      "url": "https://store.steampowered.com/app/361420/",
+      "description": "",
+      "rank": 1
+    },
     {
       "id": "steam_2909400",
       "store": "Steam",
@@ -155,7 +155,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
       "url": "https://store.steampowered.com/app/2909400/",
       "description": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "steam_1462040",
@@ -169,33 +169,19 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
       "url": "https://store.steampowered.com/app/1462040/",
       "description": "",
-      "rank": 2
-    },
-    {
-      "id": "steam_9121",
-      "store": "Steam",
-      "title": "アトリエ ～アーランドの錬金術士１・２・３～ DX",
-      "original_price_num": 15840,
-      "final_price_num": 2706,
-      "original_price": "¥15,840",
-      "final_price": "¥2,706",
-      "discount_percent": 82,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/9121/vbbcpcffnlu81r3q/header_ratio_japanese.jpg?t=1648443742",
-      "url": "https://store.steampowered.com/app/9121/",
-      "description": "",
       "rank": 3
     },
     {
-      "id": "steam_1091500",
+      "id": "steam_266410",
       "store": "Steam",
-      "title": "サイバーパンク2077",
-      "original_price_num": 8778,
-      "final_price_num": 2633,
-      "original_price": "¥8,778",
-      "final_price": "¥2,633",
-      "discount_percent": 70,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-      "url": "https://store.steampowered.com/app/1091500/",
+      "title": "iRacing",
+      "original_price_num": 1380,
+      "final_price_num": 552,
+      "original_price": "¥1,380",
+      "final_price": "¥552",
+      "discount_percent": 60,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
+      "url": "https://store.steampowered.com/app/266410/",
       "description": "",
       "rank": 4
     },
@@ -256,16 +242,16 @@
       "rank": 8
     },
     {
-      "id": "steam_4570720",
+      "id": "steam_2246340",
       "store": "Steam",
-      "title": "ドラゴンソード:アウェイクニング",
-      "original_price_num": 3480,
-      "final_price_num": 2610,
-      "original_price": "¥3,480",
-      "final_price": "¥2,610",
+      "title": "モンスターハンターワイルズ",
+      "original_price_num": 4990,
+      "final_price_num": 3742,
+      "original_price": "¥4,990",
+      "final_price": "¥3,742",
       "discount_percent": 25,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
-      "url": "https://store.steampowered.com/app/4570720/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
+      "url": "https://store.steampowered.com/app/2246340/",
       "description": "",
       "rank": 9
     },
@@ -286,6 +272,34 @@
   ],
   "price_ranking": [
     {
+      "id": "steam_361420",
+      "store": "Steam",
+      "title": "ASTRONEER",
+      "original_price_num": 3500,
+      "final_price_num": 350,
+      "original_price": "¥3,500",
+      "final_price": "¥350",
+      "discount_percent": 90,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
+      "url": "https://store.steampowered.com/app/361420/",
+      "description": "",
+      "rank": 1
+    },
+    {
+      "id": "steam_266410",
+      "store": "Steam",
+      "title": "iRacing",
+      "original_price_num": 1380,
+      "final_price_num": 552,
+      "original_price": "¥1,380",
+      "final_price": "¥552",
+      "discount_percent": 60,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
+      "url": "https://store.steampowered.com/app/266410/",
+      "description": "",
+      "rank": 2
+    },
+    {
       "id": "steam_2909400",
       "store": "Steam",
       "title": "FINAL FANTASY VII REBIRTH",
@@ -297,7 +311,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
       "url": "https://store.steampowered.com/app/2909400/",
       "description": "",
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "steam_1462040",
@@ -311,7 +325,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
       "url": "https://store.steampowered.com/app/1462040/",
       "description": "",
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "steam_3240220",
@@ -325,7 +339,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
       "url": "https://store.steampowered.com/app/3240220/",
       "description": "",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "steam_2868840",
@@ -339,7 +353,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
       "url": "https://store.steampowered.com/app/2868840/",
       "description": "",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "steam_3651540",
@@ -353,47 +367,19 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
       "url": "https://store.steampowered.com/app/3651540/",
       "description": "",
-      "rank": 5
-    },
-    {
-      "id": "steam_4570720",
-      "store": "Steam",
-      "title": "ドラゴンソード:アウェイクニング",
-      "original_price_num": 3480,
-      "final_price_num": 2610,
-      "original_price": "¥3,480",
-      "final_price": "¥2,610",
-      "discount_percent": 25,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
-      "url": "https://store.steampowered.com/app/4570720/",
-      "description": "",
-      "rank": 6
-    },
-    {
-      "id": "steam_1091500",
-      "store": "Steam",
-      "title": "サイバーパンク2077",
-      "original_price_num": 8778,
-      "final_price_num": 2633,
-      "original_price": "¥8,778",
-      "final_price": "¥2,633",
-      "discount_percent": 70,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-      "url": "https://store.steampowered.com/app/1091500/",
-      "description": "",
       "rank": 7
     },
     {
-      "id": "steam_9121",
+      "id": "steam_2246340",
       "store": "Steam",
-      "title": "アトリエ ～アーランドの錬金術士１・２・３～ DX",
-      "original_price_num": 15840,
-      "final_price_num": 2706,
-      "original_price": "¥15,840",
-      "final_price": "¥2,706",
-      "discount_percent": 82,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/9121/vbbcpcffnlu81r3q/header_ratio_japanese.jpg?t=1648443742",
-      "url": "https://store.steampowered.com/app/9121/",
+      "title": "モンスターハンターワイルズ",
+      "original_price_num": 4990,
+      "final_price_num": 3742,
+      "original_price": "¥4,990",
+      "final_price": "¥3,742",
+      "discount_percent": 25,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
+      "url": "https://store.steampowered.com/app/2246340/",
       "description": "",
       "rank": 8
     },
