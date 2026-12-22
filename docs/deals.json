@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_74af9838712c44f7a8c3fd70a42b8acb",
+    "store": "Epic Games",
+    "title": "Demonic Mahjong",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/demonic-mahjong-b2778d",
+    "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+    "summary": "Epic Gamesストアにて『Demonic Mahjong』が100%OFFの無料配布中です。通常は有料で販売されている麻雀ゲームが、今なら0円でライブラリに追加できます。お得にPCゲームを手に入れる絶好のチャンスですので、麻雀好きの方はこの機会をお見逃しなく。",
+    "target_player": "麻雀ゲームが好きな方や、無料でPCゲームをコレクションに追加したいプレイヤー",
+    "updated_at": "2026-12-22"
+  },
+  {
     "id": "steam_266410",
     "store": "Steam",
     "title": "iRacing",
