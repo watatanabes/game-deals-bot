@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "top_sellers": [
     {
       "id": "steam_5777640",
@@ -38,7 +38,7 @@
       "original_price": "¥9,790",
       "final_price": "¥6,853",
       "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797845772",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
       "url": "https://store.steampowered.com/app/2288340/",
       "description": "",
       "rank": 3
@@ -58,16 +58,16 @@
       "rank": 4
     },
     {
-      "id": "steam_814380",
+      "id": "steam_1371980",
       "store": "Steam",
-      "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "original_price_num": 8360,
-      "final_price_num": 4180,
-      "original_price": "¥8,360",
-      "final_price": "¥4,180",
-      "discount_percent": 50,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-      "url": "https://store.steampowered.com/app/814380/",
+      "title": "ノー レスト フォー ザ ウィケッド",
+      "original_price_num": 4620,
+      "final_price_num": 3234,
+      "original_price": "¥4,620",
+      "final_price": "¥3,234",
+      "discount_percent": 30,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/331de7e745f43867f0a220339153ac6019822ea4/header.jpg?t=1797529489",
+      "url": "https://store.steampowered.com/app/1371980/",
       "description": "",
       "rank": 5
     },
@@ -84,6 +84,20 @@
       "url": "https://store.steampowered.com/app/2868840/",
       "description": "",
       "rank": 6
+    },
+    {
+      "id": "steam_3651540",
+      "store": "Steam",
+      "title": "会社員の覗き見",
+      "original_price_num": 2550,
+      "final_price_num": 2295,
+      "original_price": "¥2,550",
+      "final_price": "¥2,295",
+      "discount_percent": 10,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
+      "url": "https://store.steampowered.com/app/3651540/",
+      "description": "",
+      "rank": 7
     },
     {
       "id": "steam_5207980",
@@ -97,66 +111,38 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1797848808",
       "url": "https://store.steampowered.com/app/5207980/",
       "description": "",
-      "rank": 7
-    },
-    {
-      "id": "steam_3681610",
-      "store": "Steam",
-      "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-      "original_price_num": 7700,
-      "final_price_num": 7700,
-      "original_price": "¥7,700",
-      "final_price": "¥7,700",
-      "discount_percent": 0,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5992f8dd7390eb6e641437ff0af6f3b32d3ff054/header_japanese.jpg?t=1796736542",
-      "url": "https://store.steampowered.com/app/3681610/",
-      "description": "",
       "rank": 8
     },
     {
-      "id": "steam_3651540",
+      "id": "steam_814380",
       "store": "Steam",
-      "title": "会社員の覗き見",
-      "original_price_num": 2550,
-      "final_price_num": 2295,
-      "original_price": "¥2,550",
-      "final_price": "¥2,295",
-      "discount_percent": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/714b8f358d47f3c127ae1455f7159ff7158cb313/header_japanese.jpg?t=1797569852",
-      "url": "https://store.steampowered.com/app/3651540/",
+      "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "original_price_num": 8360,
+      "final_price_num": 4180,
+      "original_price": "¥8,360",
+      "final_price": "¥4,180",
+      "discount_percent": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "url": "https://store.steampowered.com/app/814380/",
       "description": "",
       "rank": 9
     },
     {
-      "id": "steam_3932890",
+      "id": "steam_3101040",
       "store": "Steam",
-      "title": "Escape from Tarkov",
-      "original_price_num": 7500,
-      "final_price_num": 5625,
-      "original_price": "¥7,500",
-      "final_price": "¥5,625",
-      "discount_percent": 25,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
-      "url": "https://store.steampowered.com/app/3932890/",
+      "title": "魔法少女ノ魔女裁判",
+      "original_price_num": 3500,
+      "final_price_num": 2800,
+      "original_price": "¥3,500",
+      "final_price": "¥2,800",
+      "discount_percent": 20,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/header.jpg?t=1797840539",
+      "url": "https://store.steampowered.com/app/3101040/",
       "description": "",
       "rank": 10
     }
   ],
   "discount_ranking": [
-    {
-      "id": "steam_361420",
-      "store": "Steam",
-      "title": "ASTRONEER",
-      "original_price_num": 3500,
-      "final_price_num": 350,
-      "original_price": "¥3,500",
-      "final_price": "¥350",
-      "discount_percent": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-      "url": "https://store.steampowered.com/app/361420/",
-      "description": "",
-      "rank": 1
-    },
     {
       "id": "steam_2909400",
       "store": "Steam",
@@ -168,6 +154,20 @@
       "discount_percent": 85,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
       "url": "https://store.steampowered.com/app/2909400/",
+      "description": "",
+      "rank": 1
+    },
+    {
+      "id": "steam_1462040",
+      "store": "Steam",
+      "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "original_price_num": 5478,
+      "final_price_num": 986,
+      "original_price": "¥5,478",
+      "final_price": "¥986",
+      "discount_percent": 82,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
+      "url": "https://store.steampowered.com/app/1462040/",
       "description": "",
       "rank": 2
     },
@@ -214,6 +214,20 @@
       "rank": 5
     },
     {
+      "id": "steam_1086940",
+      "store": "Steam",
+      "title": "Baldur's Gate 3",
+      "original_price_num": 8499,
+      "final_price_num": 5524,
+      "original_price": "¥8,499",
+      "final_price": "¥5,524",
+      "discount_percent": 35,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "url": "https://store.steampowered.com/app/1086940/",
+      "description": "",
+      "rank": 6
+    },
+    {
       "id": "steam_1245620",
       "store": "Steam",
       "title": "ELDEN RING",
@@ -225,7 +239,21 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "url": "https://store.steampowered.com/app/1245620/",
       "description": "",
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "id": "steam_1371980",
+      "store": "Steam",
+      "title": "ノー レスト フォー ザ ウィケッド",
+      "original_price_num": 4620,
+      "final_price_num": 3234,
+      "original_price": "¥4,620",
+      "final_price": "¥3,234",
+      "discount_percent": 30,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/331de7e745f43867f0a220339153ac6019822ea4/header.jpg?t=1797529489",
+      "url": "https://store.steampowered.com/app/1371980/",
+      "description": "",
+      "rank": 8
     },
     {
       "id": "steam_2288340",
@@ -236,24 +264,10 @@
       "original_price": "¥9,790",
       "final_price": "¥6,853",
       "discount_percent": 30,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797845772",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
       "url": "https://store.steampowered.com/app/2288340/",
       "description": "",
-      "rank": 7
-    },
-    {
-      "id": "steam_3932890",
-      "store": "Steam",
-      "title": "Escape from Tarkov",
-      "original_price_num": 7500,
-      "final_price_num": 5625,
-      "original_price": "¥7,500",
-      "final_price": "¥5,625",
-      "discount_percent": 25,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
-      "url": "https://store.steampowered.com/app/3932890/",
-      "description": "",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "steam_2868840",
@@ -267,38 +281,10 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
       "url": "https://store.steampowered.com/app/2868840/",
       "description": "",
-      "rank": 9
-    },
-    {
-      "id": "steam_4530370",
-      "store": "Steam",
-      "title": "Football Manager 27",
-      "original_price_num": 7990,
-      "final_price_num": 6392,
-      "original_price": "¥7,990",
-      "final_price": "¥6,392",
-      "discount_percent": 20,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
-      "url": "https://store.steampowered.com/app/4530370/",
-      "description": "",
       "rank": 10
     }
   ],
   "price_ranking": [
-    {
-      "id": "steam_361420",
-      "store": "Steam",
-      "title": "ASTRONEER",
-      "original_price_num": 3500,
-      "final_price_num": 350,
-      "original_price": "¥3,500",
-      "final_price": "¥350",
-      "discount_percent": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-      "url": "https://store.steampowered.com/app/361420/",
-      "description": "",
-      "rank": 1
-    },
     {
       "id": "steam_2909400",
       "store": "Steam",
@@ -310,6 +296,20 @@
       "discount_percent": 85,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
       "url": "https://store.steampowered.com/app/2909400/",
+      "description": "",
+      "rank": 1
+    },
+    {
+      "id": "steam_1462040",
+      "store": "Steam",
+      "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "original_price_num": 5478,
+      "final_price_num": 986,
+      "original_price": "¥5,478",
+      "final_price": "¥986",
+      "discount_percent": 82,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
+      "url": "https://store.steampowered.com/app/1462040/",
       "description": "",
       "rank": 2
     },
@@ -370,6 +370,34 @@
       "rank": 6
     },
     {
+      "id": "steam_3101040",
+      "store": "Steam",
+      "title": "魔法少女ノ魔女裁判",
+      "original_price_num": 3500,
+      "final_price_num": 2800,
+      "original_price": "¥3,500",
+      "final_price": "¥2,800",
+      "discount_percent": 20,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/header.jpg?t=1797840539",
+      "url": "https://store.steampowered.com/app/3101040/",
+      "description": "",
+      "rank": 7
+    },
+    {
+      "id": "steam_1371980",
+      "store": "Steam",
+      "title": "ノー レスト フォー ザ ウィケッド",
+      "original_price_num": 4620,
+      "final_price_num": 3234,
+      "original_price": "¥4,620",
+      "final_price": "¥3,234",
+      "discount_percent": 30,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/331de7e745f43867f0a220339153ac6019822ea4/header.jpg?t=1797529489",
+      "url": "https://store.steampowered.com/app/1371980/",
+      "description": "",
+      "rank": 8
+    },
+    {
       "id": "steam_814380",
       "store": "Steam",
       "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
@@ -381,64 +409,36 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
       "url": "https://store.steampowered.com/app/814380/",
       "description": "",
-      "rank": 7
-    },
-    {
-      "id": "steam_3932890",
-      "store": "Steam",
-      "title": "Escape from Tarkov",
-      "original_price_num": 7500,
-      "final_price_num": 5625,
-      "original_price": "¥7,500",
-      "final_price": "¥5,625",
-      "discount_percent": 25,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
-      "url": "https://store.steampowered.com/app/3932890/",
-      "description": "",
-      "rank": 8
-    },
-    {
-      "id": "steam_1245620",
-      "store": "Steam",
-      "title": "ELDEN RING",
-      "original_price_num": 9240,
-      "final_price_num": 6006,
-      "original_price": "¥9,240",
-      "final_price": "¥6,006",
-      "discount_percent": 35,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-      "url": "https://store.steampowered.com/app/1245620/",
-      "description": "",
       "rank": 9
     },
     {
-      "id": "steam_4530370",
+      "id": "steam_1086940",
       "store": "Steam",
-      "title": "Football Manager 27",
-      "original_price_num": 7990,
-      "final_price_num": 6392,
-      "original_price": "¥7,990",
-      "final_price": "¥6,392",
-      "discount_percent": 20,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
-      "url": "https://store.steampowered.com/app/4530370/",
+      "title": "Baldur's Gate 3",
+      "original_price_num": 8499,
+      "final_price_num": 5524,
+      "original_price": "¥8,499",
+      "final_price": "¥5,524",
+      "discount_percent": 35,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "url": "https://store.steampowered.com/app/1086940/",
       "description": "",
       "rank": 10
     }
   ],
   "free_games": [
     {
-      "id": "epic_74af9838712c44f7a8c3fd70a42b8acb",
+      "id": "epic_b2472cbf4aba450cb3b11381e23636a8",
       "store": "Epic Games",
-      "title": "Demonic Mahjong",
+      "title": "Dungeon Clawler",
       "original_price_num": 0,
       "final_price_num": 0,
       "original_price": "有料",
       "final_price": "無料（0円）",
       "discount_percent": 100,
-      "url": "https://store.epicgames.com/ja/p/demonic-mahjong-b2778d",
-      "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
-      "description": "Demonic Mahjong",
+      "url": "https://store.epicgames.com/ja/p/dungeon-clawler-e9f16f",
+      "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+      "description": "Dungeon Clawler",
       "rank": 1
     }
   ]

@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_b2472cbf4aba450cb3b11381e23636a8",
+    "store": "Epic Games",
+    "title": "Dungeon Clawler",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/dungeon-clawler-e9f16f",
+    "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+    "summary": "Epic Gamesにてダンジョンクローラー作品『Dungeon Clawler』が100%オフの無料配布を実施中！通常有料のタイトルが期間限定で0円となり、ライブラリに追加すればいつでもプレイ可能です。気になっていた方はこの非常にお得なチャンスを逃さず手に入れましょう。",
+    "target_player": "ダンジョン探索ゲームが好きな人や、Epic Gamesの無料配布でお得にゲームを入手したいPCゲーマー",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "epic_74af9838712c44f7a8c3fd70a42b8acb",
     "store": "Epic Games",
     "title": "Demonic Mahjong",
