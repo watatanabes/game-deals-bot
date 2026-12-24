@@ -1,5 +1,18 @@
 [
   {
+    "id": "steam_2215430",
+    "store": "Steam",
+    "title": "Ghost of Tsushima DIRECTOR'S CUT",
+    "original_price": "¥7,590",
+    "final_price": "¥3,795",
+    "discount_percent": 50,
+    "url": "https://store.steampowered.com/app/2215430/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+    "summary": "Steamにて『Ghost of Tsushima DIRECTOR'S CUT』が50%OFFの3,795円でセール中。美しい対馬を舞台に侍の戦いを描くオープンワールド時代劇アクションが、定価7,590円から半額となり大変お得です。本格的な侍体験を始めたい人におすすめです。",
+    "target_player": "侍や時代劇の世界観、オープンワールドアクションが好きなプレイヤー",
+    "updated_at": "2026-12-24"
+  },
+  {
     "id": "epic_86cc1add6fcb4338a3507126ecb8c12b",
     "store": "Epic Games",
     "title": "Fortune Seller",
