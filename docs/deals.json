@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_86cc1add6fcb4338a3507126ecb8c12b",
+    "store": "Epic Games",
+    "title": "Fortune Seller",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/fortune-seller-218103",
+    "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+    "summary": "Epic Gamesストアにて『Fortune Seller』が100%OFFの無料配布を実施中！通常は有料のタイトルが今なら0円で手に入り、ライブラリに追加すればずっと遊べます。気になっていた作品を完全無料で手軽に入手できる絶好のチャンスですので、ぜひチェックしてみてください。",
+    "target_player": "無料でお得にゲームを入手したい方や、『Fortune Seller』の世界観に関心があるPCゲームプレイヤー",
+    "updated_at": "2026-12-24"
+  },
+  {
     "id": "epic_b2472cbf4aba450cb3b11381e23636a8",
     "store": "Epic Games",
     "title": "Dungeon Clawler",
