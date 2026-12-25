@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_b515df1279a240a493e3841f3e6a0dc3",
+    "store": "Epic Games",
+    "title": "Sea of Stars: Sunset Edition",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/sea-of-stars-sunset-edition-c9cf97",
+    "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+    "summary": "Epic Gamesストアにて『Sea of Stars: Sunset Edition』の100%OFF無料配布が実施中です！美麗なピクセルアートとクラシックなターン制バトルが融合した大人気RPGをお得に入手できるチャンス。通常有料の本作を今なら0円でライブラリに追加できます。",
+    "target_player": "王道RPGやクラシックなターン制バトル、美麗なピクセルアートが好きなプレイヤー",
+    "updated_at": "2026-12-25"
+  },
+  {
     "id": "steam_2215430",
     "store": "Steam",
     "title": "Ghost of Tsushima DIRECTOR'S CUT",
