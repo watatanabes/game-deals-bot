@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_b147a2be906141109b85a94b5a8d54e0",
+    "store": "Epic Games",
+    "title": "DEATHLOOP",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/deathloop",
+    "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+    "summary": "Epic Gamesストアにて、タイムループを打破するために戦うFPS『DEATHLOOP』が100%オフの無料配布中！通常有料のタイトルが0円で手に入る大チャンスです。謎を解き明かしながら標的を暗殺するスタイリッシュなアクションを、この機会にぜひライブラリに追加しておきましょう。",
+    "target_player": "タイムループ要素やステルスアクション、FPSが好きなPCゲーマー",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "epic_b515df1279a240a493e3841f3e6a0dc3",
     "store": "Epic Games",
     "title": "Sea of Stars: Sunset Edition",
