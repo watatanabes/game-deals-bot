@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_a8e2ea044b3940f5ac72d4a6b287f3b4",
+    "store": "Epic Games",
+    "title": "UNBEATABLE",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/unbeatable-e0ea49",
+    "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+    "summary": "Epic Gamesストアにて『UNBEATABLE』が100%OFFの無料配布中です。通常有料の本作を今なら0円で手に入れることができ、期間中にライブラリへ追加しておけばセール終了後もそのまま楽しめます。完全無料のこのお得なチャンスをお見逃しなく。",
+    "target_player": "お得にPCゲームを手に入れたい方や、注目のインディーゲームを無料で楽しみたいプレイヤー",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "epic_b147a2be906141109b85a94b5a8d54e0",
     "store": "Epic Games",
     "title": "DEATHLOOP",
