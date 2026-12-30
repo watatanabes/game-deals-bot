@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_6530149f2d574e2a923fe059027e1473",
+    "store": "Epic Games",
+    "title": "The Survivalists",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/the-survivalists-a43bfc",
+    "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+    "summary": "Epic Gamesストアにてサバイバルサンドボックスゲーム『The Survivalists』が期間限定で100%OFFの無料配布中！無人島を舞台にサバイバル生活を送りながら探索やクラフトが楽しめる人気作です。通常有料のタイトルが0円で手に入る大チャンスなので、この機会をお見逃しなく。",
+    "target_player": "サバイバルクラフトや無人島探索が好きなプレイヤー、お得にPCゲームを手に入れたい方",
+    "updated_at": "2026-12-30"
+  },
+  {
     "id": "epic_a531d855e14041518358f2d1f743adde",
     "store": "Epic Games",
     "title": "Alien: Isolation",
