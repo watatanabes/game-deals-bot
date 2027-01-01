@@ -1,5 +1,18 @@
 [
   {
+    "id": "epic_bc46e442de0b4d2aaf317a947e1c0ce1",
+    "store": "Epic Games",
+    "title": "PAYDAY 3",
+    "original_price": "有料",
+    "final_price": "無料（0円）",
+    "discount_percent": 100,
+    "url": "https://store.epicgames.com/ja/p/payday-3",
+    "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+    "summary": "Epic Gamesにて、協力型クライムFPS『PAYDAY 3』が100%OFFの無料配布中！プレイヤーは犯罪集団の一員となり、綿密な計画と連携で強盗ミッションに挑みます。有料タイトルを完全無料で入手できる超お得なこの機会に、ぜひライブラリに追加しておきましょう。",
+    "target_player": "仲間と協力してスリリングな強盗ミッションに挑みたい協力型FPSファン",
+    "updated_at": "2027-01-01"
+  },
+  {
     "id": "epic_6530149f2d574e2a923fe059027e1473",
     "store": "Epic Games",
     "title": "The Survivalists",
